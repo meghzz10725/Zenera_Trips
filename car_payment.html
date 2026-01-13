@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Ride Payment - ZenEra</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="styles/bootstrap4/bootstrap.min.css">
+    <link href="plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" type="text/css" href="styles/contact_styles.css">
+    <style>
+        /* --- Root Layout --- */
+        body {
+            background: #f8f9fb;
+        }
+
+        .header {
+            z-index: 1000;
+        }
+
+        .payment-container {
+            max-width: 850px;
+            margin: 40px auto 60px;
+            padding: 0 15px;
+        }
+
+        /* Teal Header Strip for Steps - Moved down to clear Nav */
+        .step_strip {
+            background: #7ca1a9;
+            padding: 20px 0 40px;
+            margin-top: 175px;
+            /* Pushes below the absolute/fixed header */
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .step_bar {
+            display: flex;
+            justify-content: space-between;
+            max-width: 600px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .step_bar::before {
+            content: '';
+            position: absolute;
+            top: 13px;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .step_dot {
+            text-align: center;
+            z-index: 2;
+        }
+
+        .step_circle {
+            width: 28px;
+            height: 28px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            color: rgba(255, 255, 255, 0.6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 5px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .step_dot.active .step_circle {
+            background: #fa9e1b;
+            color: #fff;
+        }
+
+        .step_dot.completed .step_circle {
+            background: #fa9e1b;
+            color: #fff;
+        }
+
+        .step_txt {
+            font-size: 10px;
+            color: rgba(255, 255, 255, 0.5);
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        .step_dot.active .step_txt {
+            color: #fff;
+        }
+
+        /* Main Bill Card */
+        .bill_card {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+            margin-top: -20px;
+            position: relative;
+            z-index: 3;
+        }
+
+        .ride_header {
+            display: flex;
+            gap: 25px;
+            margin-bottom: 30px;
+            align-items: center;
+        }
+
+        .ride_icon {
+            width: 120px;
+            /* Increased by 20px */
+            height: 105px;
+            /* Increased by 20px */
+            background: #fdf7f0;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #eee;
+            font-size: 60px;
+            /* Increased icon size */
+        }
+
+        .ride_info_text h2 {
+            font-size: 26px;
+            font-weight: 700;
+            color: #2d2c2c;
+            margin: 0;
+        }
+
+        .ride_info_text p {
+            color: #888;
+            margin: 3px 0;
+            font-size: 14px;
+        }
+
+        /* Fare Table */
+        .fare_box {
+            border: 1px solid #efefef;
+            border-radius: 10px;
+            padding: 30px;
+            margin-top: 25px;
+        }
+
+        .fare_title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #2d2c2c;
+            margin-bottom: 25px;
+        }
+
+        .fare_row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            font-size: 15px;
+            color: #555;
+        }
+
+        .total_row {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 25px;
+            padding-top: 25px;
+            border-top: 2px solid #fa9e1b;
+            font-size: 22px;
+            font-weight: 700;
+            color: #2d2c2c;
+        }
+
+        /* Action Button */
+        .confirm_btn {
+            width: 100%;
+            padding: 18px;
+            background: #fa9e1b;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 17px;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-top: 35px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .confirm_btn:hover {
+            background: #e68a00;
+        }
+
+        .success_view {
+            text-align: center;
+            padding: 60px 0;
+        }
+
+        .success_view i {
+            color: #28a745;
+            font-size: 70px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="super_container">
+        <!-- Main Navbar (Standard) -->
+        <header class="header">
+            <div class="top_bar">
+                <div class="container">
+                    <div class="row">
+                        <div class="col d-flex flex-row">
+                            <div class="phone">+45 345 3324 56789</div>
+                            <div class="user_box ml-auto" id="userBox"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <nav class="main_nav">
+                <div class="container">
+                    <div class="row">
+                        <div class="col main_nav_col d-flex flex-row align-items-center justify-content-start">
+                            <div class="logo_container">
+                                <div class="logo"><a href="index.html"><img src="images/logo.png" alt="">ZENERA</a>
+                                </div>
+                            </div>
+                            <div class="main_nav_container ml-auto">
+                                <ul class="main_nav_list">
+                                    <li class="main_nav_item"><a href="index.html">Home</a></li>
+                                    <li class="main_nav_item"><a href="about.html">About us</a></li>
+                                    <li class="main_nav_item"><a href="offers.html">Offers</a></li>
+                                    <li class="main_nav_item"><a href="blog.html">News</a></li>
+                                    <li class="main_nav_item"><a href="contact.html">Contact</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Steps Strip - Pushed down to avoid overlap -->
+        <div class="step_strip">
+            <div class="step_bar">
+                <div class="step_dot completed">
+                    <div class="step_circle">1</div>
+                    <div class="step_txt">Request</div>
+                </div>
+                <div class="step_dot completed">
+                    <div class="step_circle">2</div>
+                    <div class="step_txt">Accepted</div>
+                </div>
+                <div class="step_dot active">
+                    <div class="step_circle">3</div>
+                    <div class="step_txt">Payment</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="payment-container" id="payment_host">
+            <div class="bill_card" id="bill_load_area">
+                <div class="text-center py-5"><i class="fa fa-spinner fa-spin fa-2x text-warning"></i></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/jquery-3.2.1.min.js"></script>
+    <script src="js/auth.js"></script>
+    <script>
+        const CAR_INFO = {
+            'Economy Car': { rate: 12, icon: '🚕' },
+            'SUV': { rate: 14, icon: '🚙' },
+            'Sedan Premium': { rate: 16, icon: '🚗' },
+            'Hatchback': { rate: 18, icon: '🚗' },
+            'Minivan': { rate: 13, icon: '🚐' },
+            'Luxury Sedan': { rate: 17, icon: '✨' }
+        };
+
+        async function init() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const id = urlParams.get('id');
+            if (!id) return window.location.href = 'profile.html';
+
+            try {
+                const res = await fetch(`/api/bookings/rides/${id}`, { headers: getAuthHeaders() });
+                const { ride } = await res.json();
+
+                const start = new Date(ride.start_date);
+                const end = new Date(ride.end_date);
+                const days = Math.max(1, Math.ceil(Math.abs(end - start) / (1000 * 60 * 60 * 24)) + 1);
+
+                const car = CAR_INFO[ride.vehicle_type] || { rate: 15, icon: '🚕' };
+                const distFare = (days * 300) * car.rate;
+                const driverFee = days * 300;
+                const total = distFare + driverFee;
+
+                document.getElementById('bill_load_area').innerHTML = `
+                    <div class="ride_header">
+                        <div class="ride_icon">${car.icon}</div>
+                        <div class="ride_info_text">
+                            <h2>${ride.pickup} → ${ride.drop_location || ride.dropLocation}</h2>
+                            <p><strong>Vehicle:</strong> ${ride.vehicle_type}</p>
+                            <p><strong>Trip Duration:</strong> ${days} Days (${ride.start_date} to ${ride.end_date})</p>
+                        </div>
+                    </div>
+
+                    <div class="fare_box">
+                        <div class="fare_title">Fixed Outstation Fare</div>
+                        
+                        <div class="fare_row">
+                            <span>Min. Chargeable Distance (${days} days × 300km)</span>
+                            <span>${days * 300} km</span>
+                        </div>
+                        <div class="fare_row">
+                            <span>Distance Fare (${days * 300}km × ₹${car.rate}/km)</span>
+                            <span>₹${distFare.toLocaleString()}</span>
+                        </div>
+                        <div class="fare_row">
+                            <span>Driver Allowance (${days} days × ₹300)</span>
+                            <span>₹${driverFee.toLocaleString()}</span>
+                        </div>
+
+                        <div class="total_row">
+                            <span>Total Payable</span>
+                            <span>₹${total.toLocaleString()}</span>
+                        </div>
+                    </div>
+
+                    <button class="confirm_btn" onclick="finalize(${ride.id})">
+                        CONFIRM & PAY ₹${total.toLocaleString()}
+                    </button>
+                `;
+
+            } catch (e) {
+                console.error(e);
+            }
+        }
+
+        async function finalize(rideId) {
+            const btn = document.querySelector('.confirm_btn');
+            btn.disabled = true;
+            btn.innerText = 'CONIFRMING...';
+
+            try {
+                await fetch(`/api/bookings/rides/${rideId}/pay`, { method: 'PATCH', headers: getAuthHeaders() });
+
+                document.getElementById('payment_host').innerHTML = `
+                    <div class="bill_card success_view">
+                        <i class="fa fa-check-circle"></i>
+                        <h2>Payment Successful!</h2>
+                        <p>Your ride has been confirmed. Check your dashboard for more details.</p>
+                        <a href="profile.html" class="btn btn-warning" style="margin-top:20px; color:#fff; font-weight:700;">BACK TO DASHBOARD</a>
+                    </div>
+                `;
+            } catch (err) {
+                alert('Payment was processed but the server failed to update your status. Error: ' + err.message);
+                btn.disabled = false;
+                btn.innerText = 'RETRY CONFIRMATION';
+            }
+        }
+
+        requireAuth();
+        init();
+    </script>
+</body>
+
+</html>

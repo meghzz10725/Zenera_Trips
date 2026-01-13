@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Cache Test</title>
+</head>
+
+<body>
+    <h1>offers_filter.js Cache Test</h1>
+    <p>Open browser console (F12) and check:</p>
+    <ol>
+        <li>Does localStorage.getItem('token') show a token? <span id="token"></span></li>
+        <li>Check console for any errors</li>
+    </ol>
+    <script src="js/auth.js"></script>
+    <script>
+        const token = localStorage.getItem('token');
+        document.getElementById('token').textContent = token ? '✅ YES' : '❌ NO';
+        console.log('Token:', token);
+        console.log('getAuthHeaders():', typeof getAuthHeaders === 'function' ? getAuthHeaders() : 'NOT DEFINED');
+    </script>
+</body>
+
+</html>

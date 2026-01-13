@@ -1,0 +1,268 @@
+[
+  {
+    "id": 1766387637849,
+    "title": "Blore Explorers",
+    "destination": "Bangalore",
+    "price": 5000,
+    "currency": "INR",
+    "image": "images/city_landscape.png",
+    "rating": 5,
+    "stars": 5,
+    "packageType": "Local Tour",
+    "duration": "3 Days , 2 Nights",
+    "description": "Special upcoming tour hosted by Bangalore City Tours.",
+    "availableDates": [
+      "Jan 1 - Jan 3"
+    ],
+    "itinerary": [
+      "Departure from local agent meeting point",
+      "Full day curated sightseeing tour",
+      "Includes local insights and hidden gems"
+    ],
+    "inclusions": [
+      "Guided Experience",
+      "Shared Transport",
+      "Local Guidance"
+    ],
+    "amenities": [
+      "Local Support",
+      "Tour Map"
+    ],
+    "agentId": "agent_001",
+    "tourCompany": "Bangalore City Tours",
+    "maxPeople": 10,
+    "location": "Bangalore",
+    "gallery": [
+      "images/city_landscape.png"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 1766387746443,
+    "title": "Coorg Escape",
+    "destination": "Coorg",
+    "price": 12000,
+    "currency": "INR",
+    "image": "images/western_ghats.jpg",
+    "rating": 5,
+    "stars": 5,
+    "packageType": "Local Tour",
+    "duration": "6 Days , 5 Nights",
+    "description": "Special upcoming tour hosted by Garden City Explorers.",
+    "availableDates": [
+      "Dec 24 - Dec 29"
+    ],
+    "itinerary": [
+      "Departure from local agent meeting point",
+      "Full day curated sightseeing tour",
+      "Includes local insights and hidden gems"
+    ],
+    "inclusions": [
+      "Guided Experience",
+      "Shared Transport",
+      "Local Guidance"
+    ],
+    "amenities": [
+      "Local Support",
+      "Tour Map"
+    ],
+    "agentId": "agent_002",
+    "tourCompany": "Garden City Explorers",
+    "maxPeople": 14,
+    "location": "Coorg",
+    "gallery": [
+      "images/western_ghats.jpg"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 1766387848437,
+    "title": "Mysore Getaway",
+    "destination": "Mysore",
+    "price": 5000,
+    "currency": "INR",
+    "image": "images/mysore_palace.jpg",
+    "rating": 5,
+    "stars": 5,
+    "packageType": "Local Tour",
+    "duration": "4 Days, 3 Nights",
+    "description": "Special upcoming tour hosted by Mysore Royal Gateways.",
+    "availableDates": [
+      "Jan 3 - Jan 6"
+    ],
+    "itinerary": [
+      "Departure from local agent meeting point",
+      "Full day curated sightseeing tour",
+      "Includes local insights and hidden gems"
+    ],
+    "inclusions": [
+      "Guided Experience",
+      "Shared Transport",
+      "Local Guidance"
+    ],
+    "amenities": [
+      "Local Support",
+      "Tour Map"
+    ],
+    "agentId": "agent_003",
+    "tourCompany": "Mysore Royal Gateways",
+    "maxPeople": 8,
+    "location": "Mysore",
+    "gallery": [
+      "images/mysore_palace.jpg"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 1766387956294,
+    "title": "Nandi hills",
+    "destination": "Nandi Hills",
+    "price": 3000,
+    "currency": "INR",
+    "image": "images/nandi_hills.png",
+    "rating": 5,
+    "stars": 5,
+    "packageType": "Local Tour",
+    "duration": "2 Days , 1 Night",
+    "description": "Special upcoming tour hosted by Silicon Valley Safaris.",
+    "availableDates": [
+      "Dec 31 - Jan 1"
+    ],
+    "itinerary": [
+      "Departure from local agent meeting point",
+      "Full day curated sightseeing tour",
+      "Includes local insights and hidden gems"
+    ],
+    "inclusions": [
+      "Guided Experience",
+      "Shared Transport",
+      "Local Guidance"
+    ],
+    "amenities": [
+      "Local Support",
+      "Tour Map"
+    ],
+    "agentId": "agent_004",
+    "tourCompany": "Silicon Valley Safaris",
+    "maxPeople": 15,
+    "location": "Nandi Hills",
+    "gallery": [
+      "images/nandi_hills.png"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 1766395052176,
+    "title": "Beach Explorers",
+    "destination": "Goa",
+    "price": 20000,
+    "currency": "INR",
+    "image": "images/listing_9.jpg",
+    "rating": 5,
+    "stars": 5,
+    "packageType": "Local Tour",
+    "duration": "5 Days, 4 Nights",
+    "description": "Special upcoming tour hosted by Coastal Karnataka Tours.",
+    "availableDates": [
+      "Dec 31 - Jan 4"
+    ],
+    "itinerary": [
+      "Departure from local agent meeting point",
+      "Full day curated sightseeing tour",
+      "Includes local insights and hidden gems"
+    ],
+    "inclusions": [
+      "Guided Experience",
+      "Shared Transport",
+      "Local Guidance"
+    ],
+    "amenities": [
+      "Local Support",
+      "Tour Map"
+    ],
+    "agentId": "agent_009",
+    "tourCompany": "Coastal Karnataka Tours",
+    "maxPeople": 10,
+    "location": "Goa",
+    "gallery": [
+      "images/listing_9.jpg"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 1766395132307,
+    "title": "Kashmir",
+    "destination": "Kashmir",
+    "price": 28000,
+    "currency": "INR",
+    "image": "images/offer_5.jpg",
+    "rating": 5,
+    "stars": 5,
+    "packageType": "Local Tour",
+    "duration": "6 Days, 5 Nights",
+    "description": "Special upcoming tour hosted by Wanderlust Karnataka.",
+    "availableDates": [
+      "Jan 10 - Jan 15"
+    ],
+    "itinerary": [
+      "Departure from local agent meeting point",
+      "Full day curated sightseeing tour",
+      "Includes local insights and hidden gems"
+    ],
+    "inclusions": [
+      "Guided Experience",
+      "Shared Transport",
+      "Local Guidance"
+    ],
+    "amenities": [
+      "Local Support",
+      "Tour Map"
+    ],
+    "agentId": "agent_010",
+    "tourCompany": "Wanderlust Karnataka",
+    "maxPeople": 8,
+    "location": "Kashmir",
+    "gallery": [
+      "images/offer_5.jpg"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 1766456651131,
+    "title": "Mysore",
+    "destination": "Mysore Palace",
+    "price": 2000,
+    "currency": "INR",
+    "image": "images/mysore_palace.jpg",
+    "rating": 5,
+    "stars": 5,
+    "packageType": "Local Tour",
+    "duration": "2 Days, 1 Night",
+    "description": "Special upcoming tour hosted by Sandalwood Luxury Tours.",
+    "availableDates": [
+      "Dec 31 - Jan 1"
+    ],
+    "itinerary": [
+      "Departure from local agent meeting point",
+      "Full day curated sightseeing tour",
+      "Includes local insights and hidden gems"
+    ],
+    "inclusions": [
+      "Guided Experience",
+      "Shared Transport",
+      "Local Guidance"
+    ],
+    "amenities": [
+      "Local Support",
+      "Tour Map"
+    ],
+    "agentId": "agent_008",
+    "tourCompany": "Sandalwood Luxury Tours",
+    "maxPeople": 7,
+    "location": "Mysore Palace",
+    "gallery": [
+      "images/mysore_palace.jpg"
+    ],
+    "reviews": []
+  }
+]

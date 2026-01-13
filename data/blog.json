@@ -1,0 +1,73 @@
+[
+  {
+    "id": 1,
+    "title": "Try these new dream destinations",
+    "author": "Lore Papp",
+    "date": "2017-12-01",
+    "day": "01",
+    "month": "Dec, 2017",
+    "category": "Uncategorized",
+    "comments": 3,
+    "image": "images/blog_1.jpg",
+    "excerpt": "Aenean in lacus ligula. Phasellus euismod gravida eros. Aenean nec ipsum aliquet, pharetra magna id, interdum sapien.",
+    "content": "Aenean in lacus ligula. Phasellus euismod gravida eros. Aenean nec ipsum aliquet, pharetra magna id, interdum sapien. Etiam id lorem eu nisl pellentesque semper. Nullam tincidunt metus placerat, suscipit leo ut, tempus nulla. Fusce at eleifend tellus. Ut eleifend dui nunc, non fermentum qua.",
+    "slug": "new-dream-destinations"
+  },
+  {
+    "id": 2,
+    "title": "Top tips for traveling light",
+    "author": "Jane Smith",
+    "date": "2017-11-25",
+    "day": "25",
+    "month": "Nov, 2017",
+    "category": "Travel Tips",
+    "comments": 5,
+    "image": "images/blog_2.jpg",
+    "excerpt": "Learn how to pack efficiently and travel without heavy luggage.",
+    "content": "When traveling, packing light is essential. Here are the top tips to help you pack efficiently...",
+    "slug": "travel-light"
+  },
+  {
+    "id": 3,
+    "title": "Best hidden beaches around the world",
+    "author": "Mike Johnson",
+    "date": "2017-11-20",
+    "day": "20",
+    "month": "Nov, 2017",
+    "category": "Destinations",
+    "comments": 8,
+    "image": "images/blog_3.jpg",
+    "excerpt": "Discover the most beautiful and secluded beaches.",
+    "content": "From the Caribbean to Southeast Asia, there are countless hidden beaches waiting to be explored. Let's dive into some of the most stunning secret beaches...",
+    "slug": "hidden-beaches"
+  }
+ ,
+  {
+    "id": 4,
+    "title": "Best Time to Visit Kashmir",
+    "author": "Travelix Team",
+    "date": "2025-11-14",
+    "day": "14",
+    "month": "Nov",
+    "category": "Destinations",
+    "comments": 2,
+  "image": "images/blog_1.jpg",
+    "excerpt": "Learn when to visit Kashmir for perfect weather, festivals and houseboat experiences.",
+    "content": "Kashmir offers breathtaking scenery year-round but the best time to visit depends on what you want to experience. For spring blooms and mild weather visit between March and May. For snow and winter sports choose December to February. The summer months (June-August) are ideal for lush landscapes and houseboat stays in Srinagar.",
+    "slug": "best-time-kashmir"
+  },
+  {
+    "id": 5,
+    "title": "Budget Travel Guide to Goa",
+    "author": "Travelix Team",
+    "date": "2025-11-14",
+    "day": "14",
+    "month": "Nov",
+    "category": "Budget Travel",
+    "comments": 4,
+  "image": "images/blog_2.jpg",
+    "excerpt": "How to enjoy Goa on a budget: best beaches, cheap eats and affordable stays.",
+    "content": "Goa is famous for its beaches, nightlife and seafood. You can enjoy Goa on a budget by staying in guesthouses, using local transport, eating at beach shacks and visiting free public beaches. Travel off-season to save on accommodation and look for local markets for affordable souvenirs.",
+    "slug": "budget-goa-guide"
+  }
+]

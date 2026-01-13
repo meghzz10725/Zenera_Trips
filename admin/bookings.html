@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin — Bookings</title>
+  <link rel="stylesheet" href="/styles/bootstrap4/bootstrap.min.css">
+  <link rel="stylesheet" href="/plugins/font-awesome-4.7.0/css/font-awesome.min.css">
+  <style>
+    body { padding: 20px; }
+    table { width: 100%; }
+    .status-pending { color: #856404; font-weight:700; }
+    .status-confirmed { color: #155724; font-weight:700; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Bookings Admin</h2>
+    <p>Simple admin page for booking requests. This page is protected with HTTP Basic auth. Add stronger auth for production.</p>
+    <div class="row mb-3">
+      <div class="col-md-4">
+        <input id="search_input" class="form-control" placeholder="Search by customer, tour or ref...">
+      </div>
+      <div class="col-md-2">
+        <select id="per_page" class="form-control">
+          <option value="5">5 / page</option>
+          <option value="10" selected>10 / page</option>
+          <option value="25">25 / page</option>
+        </select>
+      </div>
+      <div class="col-md-6 text-right">
+        <small id="count_info" class="text-muted"></small>
+      </div>
+    </div>
+    <div id="bookings_container">
+      <table class="table table-striped table-bordered">
+        <thead>
+          <tr>
+            <th>Ref</th>
+            <th>Tour</th>
+            <th>Date</th>
+            <th>Customer</th>
+            <th>Contact</th>
+            <th>Guests</th>
+            <th>Notes</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="bookings_tbody">
+          <!-- injected -->
+        </tbody>
+      </table>
+      <nav>
+        <ul id="pagination" class="pagination"></ul>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Confirm Modal -->
+  <div class="modal fade" id="confirmModal" tabindex="-1" role="dialog" aria-labelledby="confirmModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="confirmModalLabel">Confirm booking</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <p id="confirm_body">Are you sure you want to confirm this booking?</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancel</button>
+          <button id="confirm_ok" type="button" class="btn btn-primary">Confirm booking</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/jquery-3.2.1.min.js"></script>
+  <script src="/styles/bootstrap4/popper.js"></script>
+  <script src="/styles/bootstrap4/bootstrap.min.js"></script>
+  <script src="/js/admin_bookings.js"></script>
+</body>
+</html>

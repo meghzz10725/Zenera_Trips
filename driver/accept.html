@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accept Ride - Travelix</title>
+    <link rel="stylesheet" href="../styles/bootstrap4/bootstrap.min.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 500px;
+        }
+        .card {
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        }
+        .card-body {
+            padding: 40px;
+            text-align: center;
+        }
+        .success-icon {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+        .error-icon {
+            font-size: 60px;
+            margin-bottom: 20px;
+            color: #dc3545;
+        }
+        .loading-icon {
+            font-size: 48px;
+            animation: spin 2s linear infinite;
+            margin-bottom: 20px;
+        }
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        h2 {
+            color: #333;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        .btn-home {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 6px;
+            margin-top: 30px;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+        }
+        .btn-home:hover {
+            opacity: 0.9;
+            text-decoration: none;
+            color: white;
+        }
+        .ride-details {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            text-align: left;
+        }
+        .ride-details p {
+            margin-bottom: 10px;
+            color: #555;
+        }
+        .ride-details strong {
+            color: #667eea;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="card-body" id="content">
+                <div class="loading-icon">⏳</div>
+                <h2>Processing Your Acceptance...</h2>
+                <p>Please wait while we confirm your ride acceptance.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Extract URL parameters
+        const params = new URLSearchParams(window.location.search);
+        const rideId = params.get('rideId');
+        const driverId = params.get('driverId');
+
+        async function acceptRide() {
+            const content = document.getElementById('content');
+
+            if (!rideId || !driverId) {
+                content.innerHTML = `
+                    <div class="error-icon">❌</div>
+                    <h2>Invalid Link</h2>
+                    <p>The accept link is missing required information.</p>
+                    <a href="/" class="btn-home">Go to Home</a>
+                `;
+                return;
+            }
+
+            try {
+                const res = await fetch(`/api/ride-request/${rideId}/accept`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ driverId })
+                });
+
+                const data = await res.json();
+
+                if (!res.ok) {
+                    throw new Error(data.error || 'Failed to accept ride');
+                }
+
+                // Success
+                content.innerHTML = `
+                    <div class="success-icon">✓</div>
+                    <h2>Ride Accepted Successfully!</h2>
+                    <p>Thank you for accepting this ride request.</p>
+                    
+                    <div class="ride-details">
+                        <p><strong>Ride ID:</strong> ${data.rideRequest.id}</p>
+                        <p><strong>Customer:</strong> ${data.rideRequest.customerName}</p>
+                        <p><strong>Phone:</strong> ${data.rideRequest.customerPhone}</p>
+                        <p><strong>Email:</strong> ${data.rideRequest.customerEmail}</p>
+                        <p><strong>Pickup:</strong> ${data.rideRequest.pickup}</p>
+                        <p><strong>Drop:</strong> ${data.rideRequest.drop}</p>
+                        <p><strong>Start Date:</strong> ${data.rideRequest.startDate}</p>
+                        <p><strong>End Date:</strong> ${data.rideRequest.endDate}</p>
+                        ${data.rideRequest.visitingLocations ? `<p><strong>Locations:</strong> ${data.rideRequest.visitingLocations}</p>` : ''}
+                        <p><strong>Passengers:</strong> ${data.rideRequest.passengers}</p>
+                    </div>
+                    
+                    <p style="color: #28a745; font-weight: 600;">
+                        Customer confirmation email has been sent. Call them to arrange pickup!
+                    </p>
+                    
+                    <a href="/" class="btn-home">Back to Home</a>
+                `;
+
+            } catch (error) {
+                console.error('Error:', error);
+                content.innerHTML = `
+                    <div class="error-icon">❌</div>
+                    <h2>Acceptance Failed</h2>
+                    <p>${error.message}</p>
+                    <p>This ride may have already been accepted by another driver.</p>
+                    <a href="/" class="btn-home">Go to Home</a>
+                `;
+            }
+        }
+
+        // Auto-accept on page load
+        window.addEventListener('load', acceptRide);
+    </script>
+</body>
+</html>

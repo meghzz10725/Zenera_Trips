@@ -1,0 +1,26 @@
+{
+  "title": "About Travelix",
+  "intro": "We have the best tours",
+  "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus quis vulputate eros, iaculis consequat nisl. Nunc et suscipit urna. Integer elementum orci eu vehicula pretium. Donec bibendum tristique condimentum. Aenean in lacus ligula. Phasellus euismod gravida eros. Aenean nec ipsum aliquet, pharetra magna id, interdum sapien. Etiam id lorem eu nisl pellentesque semper. Nullam tincidunt metus placerat, suscipit leo ut, tempus nulla. Fusce at eleifend tellus. Ut eleifend dui nunc, non fermentum quam placerat non. Etiam venenatis nibh augue, sed eleifend justo tristique eu",
+  "image": "images/intro.png",
+  "stats": [
+    {
+      "year_2016": 1642,
+      "year_2017": 3527,
+      "label": "Clients",
+      "icon": "images/stats_1.png"
+    },
+    {
+      "year_2016": 768,
+      "year_2017": 1845,
+      "label": "Returning Clients",
+      "icon": "images/stats_2.png"
+    },
+    {
+      "year_2016": 340,
+      "year_2017": 780,
+      "label": "Destinations",
+      "icon": "images/stats_3.png"
+    }
+  ]
+}

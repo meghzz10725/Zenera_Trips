@@ -1,0 +1,50 @@
+// ===== RIDE REQUEST API (Car Rentals) =====
+// POST create ride request with auto-linking
+app.post('/api/ride-request', optionalAuth, async (req, res) => {
+  const { pickup, drop, startDate, endDate, visitingLocations, vehicleType, passengers, customerName, customerEmail, customerPhone } = req.body || {};
+
+  // For logged-in users, use their info
+  const userId = req.user ? req.user.id : null;
+  const finalName = req.user ? req.user.name : customerName;
+  const finalEmail = req.user ? req.user.email : customerEmail;
+  const finalPhone = req.user ? req.user.phone : customerPhone;
+
+  // Validation
+  if (!pickup || !drop || !startDate || !vehicleType) {
+    return res.status(400).json({ error: 'pickup, drop, startDate, and vehicleType are required' });
+  }
+
+  if (!userId && (!finalName || !finalEmail)) {
+    return res.status(400).json({ error: 'name and email are required for guest requests' });
+  }
+
+  try {
+    //  Auto-link by email if user_id is missing
+    let finalUserId = userId;
+    if (!finalUserId && finalEmail) {
+      const db = require('./database/db');
+      const existingUser = db.queryOne('SELECT id FROM users WHERE email = ?', [finalEmail]);
+      if (existingUser) {
+        finalUserId = existingUser.id;
+        console.log(`✅ Auto-linked ride request to user ${finalUserId} by email`);
+      }
+    }
+
+    // Save to SQL database
+    const db = require('./database/db');
+    const result = db.run(
+      `INSERT INTO ride_requests (user_id, pickup, drop_location, start_date, end_date, visiting_locations, vehicle_type, passengers, customer_name, customer_email, customer_phone, status, created_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'pending', CURRENT_TIMESTAMP)`,
+      [finalUserId, pickup, drop, startDate, endDate, visitingLocations || '', vehicleType, passengers || 1, finalName, finalEmail, finalPhone || '']
+    );
+
+    console.log(`✅ Ride request saved to DB (ID: ${result.lastInsertRowid}) ${finalUserId ? 'for user ' + finalUserId : 'as guest'}`);
+
+    return res.json({ ok: true, rideRequestId: result.lastInsertRowid, message: 'Ride request received! Our team will process it shortly.' });
+
+  } catch (error) {
+    console.error('Ride request error:', error);
+    return res.status(500).json({ error: 'Failed to create ride request' });
+  }
+});
+

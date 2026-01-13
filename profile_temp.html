@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>My Profile - Travelix</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Travelix Project">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="styles/bootstrap4/bootstrap.min.css">
+    <link href="plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" type="text/css" href="styles/contact_styles.css">
+    <link rel="stylesheet" type="text/css" href="styles/contact_responsive.css">
+    <style>
+        .profile-container {
+            max-width: 1000px;
+            margin: 80px auto;
+            padding: 0 15px;
+        }
+
+        .profile-header {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .profile-avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #fa9e1b, #8d4fff);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 40px;
+            font-weight: 600;
+        }
+
+        .profile-info h2 {
+            margin: 0 0 10px;
+            color: #2d2c2c;
+        }
+
+        .profile-info p {
+            margin: 5px 0;
+            color: #666;
+        }
+
+        .profile-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            background: #fa9e1b;
+            color: white;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .profile-section {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            color: #fa9e1b;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #2d2c2c;
+            font-weight: 500;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .btn-primary {
+            padding: 12px 30px;
+            background: linear-gradient(to right, #fa9e1b, #8d4fff);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .btn-danger {
+            padding: 12px 30px;
+            background: #c33;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .success-message,
+        .error-message {
+            padding: 12px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            display: none;
+        }
+
+        .success-message {
+            background: #efe;
+            color: #3c3;
+        }
+
+        .error-message {
+            background: #fee;
+            color: #c33;
+        }
+
+        .booking-card {
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+
+        .booking-card h4 {
+            margin: 0 0 10px;
+            color: #2d2c2c;
+        }
+
+        .booking-status {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 3px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .status-pending {
+            background: #fef3cd;
+            color: #856404;
+        }
+
+        .status-confirmed {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .status-cancelled {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        .status-accepted {
+            background: #d4edda;
+            color: #155724;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="super_container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="top_bar">
+                <div class="container">
+                    <div class="row">
+                        <div class="col d-flex flex-row">
+                            <div class="phone">+45 345 3324 56789</div>
+                            <div class="user_box ml-auto">
+                                <!-- Will be updated by auth.js -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="main_nav">
+                <div class="container">
+                    <div class="row">
+                        <div class="col main_nav_col d-flex flex-row align-items-center justify-content-start">
+                            <div class="logo_container">
+                                <div class="logo"><a href="index.html"><img src="images/logo.png" alt="">ZenEra</a>
+                                </div>
+                            </div>
+                            <div class="main_nav_container ml-auto">
+                                <ul class="main_nav_list">
+                                    <li class="main_nav_item"><a href="index.html">home</a></li>
+                                    <li class="main_nav_item"><a href="about.html">about us</a></li>
+                                    <li class="main_nav_item"><a href="offers.html">offers</a></li>
+                                    <li class="main_nav_item"><a href="blog.html">news</a></li>
+                                    <li class="main_nav_item"><a href="contact.html">contact</a></li>
+                                </ul>
+                            </div>
+                            <div class="hamburger">
+                                <i class="fa fa-bars trans_200"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Profile Content -->
+        <div class="home">
+            <div class="home_background parallax-window" data-parallax="scroll"
+                data-image-src="images/about_background.jpg"></div>
+            <div class="home_content">
+                <div class="home_title">My Profile</div>
+            </div>
+        </div>
+
+        <div style="padding: 60px 0; background: #f8f8f8;">
+            <div class="profile-container">
+
+                <!-- Profile Header -->
+                <div class="profile-header">
+                    <div class="profile-avatar" id="profileAvatar">U</div>
+                    <div class="profile-info">
+                        <h2 id="profileName">Loading...</h2>
+                        <p><i class="fa fa-envelope"></i> <span id="profileEmail"></span></p>
+                        <p><i class="fa fa-phone"></i> <span id="profilePhone">Not provided</span></p>
+                        <span class="profile-badge" id="profileRole">Customer</span>
+                    </div>
+                </div>
+
+                <!-- Edit Profile Section -->
+                <div class="profile-section">
+                    <h3 class="section-title">Edit Profile</h3>
+
+                    <div class="success-message" id="updateSuccess"></div>
+                    <div class="error-message" id="updateError"></div>
+
+                    <form id="updateProfileForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" class="form-control" id="name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" class="form-control" id="phone">
+                        </div>
+
+                        <button type="submit" class="btn-primary">Update Profile</button>
+                    </form>
+                </div>
+
+                <!-- Change Password Section -->
+                <div class="profile-section">
+                    <h3 class="section-title">Change Password</h3>
+
+                    <div class="success-message" id="passwordSuccess"></div>
+                    <div class="error-message" id="passwordError"></div>
+
+                    <form id="changePasswordForm">
+                        <div class="form-group">
+                            <label for="currentPassword">Current Password</label>
+                            <input type="password" class="form-control" id="currentPassword" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="newPassword">New Password</label>
+                            <input type="password" class="form-control" id="newPassword" required minlength="8">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="confirmNewPassword">Confirm New Password</label>
+                            <input type="password" class="form-control" id="confirmNewPassword" required>
+                        </div>
+
+                        <button type="submit" class="btn-primary">Change Password</button>
+                    </form>
+                </div>
+
+                <!-- My Bookings Section -->
+                <div class="profile-section">
+                    <h3 class="section-title">My Bookings</h3>
+                    <div id="bookingsList">
+                        <p style="color: #999; text-align: center;">Loading bookings...</p>
+                    </div>
+                </div>
+
+                <!-- Logout Section -->
+                <div class="profile-section">
+                    <h3 class="section-title">Account Actions</h3>
+                    <button onclick="logout()" class="btn-danger">
+                        <i class="fa fa-sign-out"></i> Logout
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col text-center">
+                        <p>© 2025 ZenEra. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="js/jquery-3.2.1.min.js"></script>
+    <script src="styles/bootstrap4/popper.js"></script>
+    <script src="styles/bootstrap4/bootstrap.min.js"></script>
+    <script src="plugins/parallax-js-master/parallax.min.js"></script>
+    <script src="js/auth.js"></script>
+    <script>
+        // Require authentication
+        if (!requireAuth()) {
+            // Execution stops here, redirected to login
+        }
+
+        // Load user profile
+        async function loadProfile() {
+            try {
+                const user = await getProfile();
+
+                // Update profile header
+                document.getElementById('profileName').textContent = user.name;
+                document.getElementById('profileEmail').textContent = user.email;
+                document.getElementById('profilePhone').textContent = user.phone || 'Not provided';
+                document.getElementById('profileRole').textContent = user.role.charAt(0).toUpperCase() + user.role.slice(1);
+                document.getElementById('profileAvatar').textContent = user.name.charAt(0).toUpperCase();
+
+                // Fill form fields
+                document.getElementById('name').value = user.name;
+                document.getElementById('phone').value = user.phone || '';
+
+            } catch (error) {
+                console.error('Failed to load profile:', error);
+                alert('Failed to load profile. Please try again.');
+            }
+        }
+
+        // Load bookings from API
+        async function loadBookings() {
+            const bookingsList = document.getElementById('bookingsList');
+
+            try {
+                // Fetch tour bookings
+                const bookingsResponse = await fetch('/api/bookings/my', {
+                    headers: getAuthHeaders()
+                });
+
+                // Fetch car rental rides
+                const ridesResponse = await fetch('/api/bookings/my-rides', {
+                    headers: getAuthHeaders()
+                });
+
+                // If API calls fail, show empty state instead of error
+                let bookings = [];
+                let rides = [];
+
+                if (bookingsResponse.ok) {
+                    const bookingsData = await bookingsResponse.json();
+                    bookings = bookingsData.bookings || [];
+                }
+
+                if (ridesResponse.ok) {
+                    const ridesData = await ridesResponse.json();
+                    rides = ridesData.rides || [];
+                }
+
+                // Display bookings or empty state
+                if (bookings.length === 0 && rides.length === 0) {
+                    bookingsList.innerHTML = `
+        <p style="color: #999; text-align: center;">
+          No bookings yet. <a href="offers.html">Browse tours</a> or <a href="carrentals.html">rent a car</a> to make your first booking!
+        </p>
+      `;
+                    return;
+                }
+
+                let html = '';
+
+                // Display tour bookings
+                if (bookings.length > 0) {
+                    html += '<h4 style="color: #fa9e1b; margin-bottom: 15px;">Tour Bookings</h4>';
+                    bookings.forEach(booking => {
+                        const statusClass = `status-${booking.status}`;
+                        const date = new Date(booking.created_at).toLocaleDateString();
+                        html += `
+          <div class="booking-card">
+            <h4>${booking.listing_title || 'Tour Booking'}</h4>
+            <p><strong>Date Range:</strong> ${booking.date_range}</p>
+            <p><strong>Guests:</strong> ${booking.adults} adults${booking.children > 0 ? ', ' + booking.children + ' children' : ''}</p>
+            ${booking.notes ? `<p><strong>Notes:</strong> ${booking.notes}</p>` : ''}
+            <p><strong>Booked on:</strong> ${date}</p>
+            <span class="booking-status ${statusClass}">${booking.status}</span>
+          </div>
+        `;
+                    });
+                }
+
+                // Display car rental rides
+                if (rides.length > 0) {
+                    html += '<h4 style="color: #fa9e1b; margin: 30px 0 15px;">Car Rental Rides</h4>';
+                    rides.forEach(ride => {
+                        const statusClass = `status-${ride.status}`;
+                        const date = new Date(ride.created_at).toLocaleDateString();
+                        html += `
+          <div class="booking-card">
+            <h4>🚗 ${ride.pickup} → ${ride.drop}</h4>
+            <p><strong>Dates:</strong> ${ride.start_date} to ${ride.end_date}</p>
+            <p><strong>Vehicle:</strong> ${ride.vehicle_type} (${ride.passengers} passengers)</p>
+            <p><strong>Requested on:</strong> ${date}</p>
+            <span class="booking-status ${statusClass}">${ride.status}</span>
+          </div>
+        `;
+                    });
+                }
+
+                bookingsList.innerHTML = html;
+
+            } catch (error) {
+                console.error('Failed to load bookings:', error);
+                // Show friendly message instead of error
+                bookingsList.innerHTML = `
+      <p style="color: #999; text-align: center;">
+        No bookings yet. <a href="offers.html">Browse tours</a> or <a href="carrentals.html">rent a car</a> to make your first booking!
+      </p>
+    `;
+            }
+        }
+
+        // Handle profile update
+        document.getElementById('updateProfileForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const successMsg = document.getElementById('updateSuccess');
+            const errorMsg = document.getElementById('updateError');
+            successMsg.style.display = 'none';
+            errorMsg.style.display = 'none';
+
+            try {
+                const updates = {
+                    name: document.getElementById('name').value,
+                    phone: document.getElementById('phone').value
+                };
+
+                await updateProfile(updates);
+
+                successMsg.textContent = 'Profile updated successfully!';
+                successMsg.style.display = 'block';
+
+                // Refresh profile display
+                loadProfile();
+
+            } catch (error) {
+                errorMsg.textContent = error.message || 'Failed to update profile';
+                errorMsg.style.display = 'block';
+            }
+        });
+
+        // Handle password change
+        document.getElementById('changePasswordForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const successMsg = document.getElementById('passwordSuccess');
+            const errorMsg = document.getElementById('passwordError');
+            const currentPassword = document.getElementById('currentPassword').value;
+            const newPassword = document.getElementById('newPassword').value;
+            const confirmNewPassword = document.getElementById('confirmNewPassword').value;
+
+            successMsg.style.display = 'none';
+            errorMsg.style.display = 'none';
+
+            // Validate passwords match
+            if (newPassword !== confirmNewPassword) {
+                errorMsg.textContent = 'New passwords do not match';
+                errorMsg.style.display = 'block';
+                return;
+            }
+
+            try {
+                await changePassword(currentPassword, newPassword);
+
+                successMsg.textContent = 'Password changed successfully!';
+                successMsg.style.display = 'block';
+
+                // Clear form
+                document.getElementById('changePasswordForm').reset();
+
+            } catch (error) {
+                errorMsg.textContent = error.message || 'Failed to change password';
+                errorMsg.style.display = 'block';
+            }
+        });
+
+        // Load profile and bookings on page load
+        loadProfile();
+        loadBookings();
+    </script>
+
+</body>
+
+</html>

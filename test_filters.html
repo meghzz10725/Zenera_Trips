@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filter Testing - Travelix</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .test-container {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #df6e4a;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #555;
+            margin-top: 20px;
+        }
+        .test-case {
+            background: #f9f9f9;
+            border-left: 4px solid #df6e4a;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        .test-case h3 {
+            margin: 0 0 10px 0;
+            color: #333;
+        }
+        .test-input {
+            background: white;
+            padding: 10px;
+            margin: 5px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 13px;
+        }
+        .test-result {
+            background: #e8f5e9;
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 4px;
+            color: #2e7d32;
+        }
+        .test-result.error {
+            background: #ffebee;
+            color: #c62828;
+        }
+        .tour-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .tour-card {
+            background: #f0f0f0;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 4px;
+        }
+        .tour-card h4 {
+            margin: 0 0 8px 0;
+            color: #333;
+        }
+        .tour-card p {
+            margin: 5px 0;
+            font-size: 13px;
+            color: #666;
+        }
+        .btn {
+            background: #df6e4a;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px 5px 5px 0;
+            font-size: 14px;
+        }
+        .btn:hover {
+            background: #c85a3a;
+        }
+        .loading {
+            color: #ff9800;
+            font-style: italic;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background: #df6e4a;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>🧪 Filter Testing - Travelix Tours</h1>
+        <p>Testing date, location, and price filtering functionality</p>
+    </div>
+
+    <div class="test-container">
+        <h2>📊 API Response Verification</h2>
+        <button class="btn" onclick="loadAndDisplayAllTours()">Load All Tours</button>
+        <div id="all-tours-result"></div>
+    </div>
+
+    <div class="test-container">
+        <h2>🔍 Filter Test Cases</h2>
+        
+        <div class="test-case">
+            <h3>Test 1: Filter by Destination (Goa)</h3>
+            <div class="test-input">
+                <strong>Filter:</strong> Destination = "Goa"<br>
+                <strong>Expected:</strong> Only Goa Beach Bliss<br>
+                <strong>Available Dates:</strong> 2025-12-18 to 2025-12-20, 2025-12-22 to 2025-12-24, etc.
+            </div>
+            <button class="btn" onclick="testFilter('Goa', '', '', '')">Run Test</button>
+            <div id="test1-result"></div>
+        </div>
+
+        <div class="test-case">
+            <h3>Test 2: Filter by Date Range (Dec 18-20)</h3>
+            <div class="test-input">
+                <strong>Filter:</strong> Check-in = 2025-12-18, Check-out = 2025-12-20<br>
+                <strong>Expected:</strong> Goa Beach Bliss (available Dec 18-20)<br>
+                <strong>Tours with matching dates:</strong> Check if they appear
+            </div>
+            <button class="btn" onclick="testFilter('', '2025-12-18', '2025-12-20', '')">Run Test</button>
+            <div id="test2-result"></div>
+        </div>
+
+        <div class="test-case">
+            <h3>Test 3: Filter by Price Range (₹20,000-30,000)</h3>
+            <div class="test-input">
+                <strong>Filter:</strong> Price = ₹20,000-30,000<br>
+                <strong>Expected:</strong> Kerala (₹28,000), Darjeeling (₹22,000), Jaipur (₹19,000 - should NOT appear)<br>
+                <strong>Tours in range:</strong> 2 tours
+            </div>
+            <button class="btn" onclick="testFilter('', '', '', '20000-30000')">Run Test</button>
+            <div id="test3-result"></div>
+        </div>
+
+        <div class="test-case">
+            <h3>Test 4: Combined Filter (Kashmir + Date Range)</h3>
+            <div class="test-input">
+                <strong>Filter:</strong> Destination = "Kashmir" + Dec 15-19<br>
+                <strong>Expected:</strong> Kashmir Complete Experience (available Dec 15-19)<br>
+                <strong>Check-in:</strong> 2025-12-15<br>
+                <strong>Check-out:</strong> 2025-12-19
+            </div>
+            <button class="btn" onclick="testFilter('Kashmir', '2025-12-15', '2025-12-19', '')">Run Test</button>
+            <div id="test4-result"></div>
+        </div>
+
+        <div class="test-case">
+            <h3>Test 5: No Results (Invalid Date)</h3>
+            <div class="test-input">
+                <strong>Filter:</strong> Check-in = 2025-11-15 (Before current date)<br>
+                <strong>Expected:</strong> No tours found<br>
+                <strong>Date:</strong> 2025-11-15 to 2025-11-20
+            </div>
+            <button class="btn" onclick="testFilter('', '2025-11-15', '2025-11-20', '')">Run Test</button>
+            <div id="test5-result"></div>
+        </div>
+
+        <div class="test-case">
+            <h3>Test 6: All Filters Combined (Kerala + Date + Price)</h3>
+            <div class="test-input">
+                <strong>Filter:</strong> Destination = "Kerala" + Jan 6-9 + Price ₹20,000-30,000<br>
+                <strong>Expected:</strong> Kerala Backwaters Cruise (₹28,000, available Jan 6-9)<br>
+            </div>
+            <button class="btn" onclick="testFilter('Kerala', '2026-01-06', '2026-01-09', '20000-30000')">Run Test</button>
+            <div id="test6-result"></div>
+        </div>
+    </div>
+
+    <div class="test-container">
+        <h2>📋 Available Tour Data</h2>
+        <button class="btn" onclick="showTourSummary()">Show Tour Summary</button>
+        <div id="tour-summary"></div>
+    </div>
+
+    <script>
+        // Load all tours and verify data structure
+        function loadAndDisplayAllTours() {
+            const resultDiv = document.getElementById('all-tours-result');
+            resultDiv.innerHTML = '<p class="loading">Loading tours...</p>';
+
+            fetch('/api/listings')
+                .catch(() => fetch('data/listings.json'))
+                .then(response => response.json())
+                .then(tours => {
+                    let html = `
+                        <div class="test-result">
+                            ✅ Successfully loaded ${tours.length} tours from API
+                        </div>
+                        <table>
+                            <tr>
+                                <th>ID</th>
+                                <th>Title</th>
+                                <th>Destination</th>
+                                <th>Price (₹)</th>
+                                <th>Rating</th>
+                                <th>Duration</th>
+                                <th>Available Dates</th>
+                            </tr>
+                    `;
+                    
+                    tours.forEach(tour => {
+                        const dateCount = tour.availableDates ? tour.availableDates.length : 0;
+                        html += `
+                            <tr>
+                                <td>${tour.id}</td>
+                                <td>${tour.title}</td>
+                                <td>${tour.destination}</td>
+                                <td>₹${tour.price.toLocaleString()}</td>
+                                <td>⭐ ${tour.rating}</td>
+                                <td>${tour.duration}</td>
+                                <td>${dateCount} date ranges</td>
+                            </tr>
+                        `;
+                    });
+                    
+                    html += '</table>';
+                    resultDiv.innerHTML = html;
+                })
+                .catch(error => {
+                    resultDiv.innerHTML = `<div class="test-result error">❌ Error: ${error.message}</div>`;
+                });
+        }
+
+        // Test individual filters
+        function testFilter(destination, checkinDate, checkoutDate, priceRange) {
+            const testNum = Array.from(arguments);
+            const resultDiv = document.getElementById(`test${testNum.filter(x => x).length}-result`) || 
+                            document.getElementById(`test${Object.values(arguments).filter(x => x).length}-result`);
+            
+            // Find which test this is
+            let testId = 1;
+            if (destination) testId = 1;
+            if (checkinDate && checkoutDate) testId = 2;
+            if (priceRange && !destination && !checkinDate) testId = 3;
+            if (destination && checkinDate && !priceRange) testId = 4;
+            if (!destination && checkinDate === '2025-11-15') testId = 5;
+            if (destination && checkinDate && priceRange) testId = 6;
+            
+            const resultDiv2 = document.getElementById(`test${testId}-result`);
+            resultDiv2.innerHTML = '<p class="loading">Running filter test...</p>';
+
+            // Simulate filter logic
+            fetch('/api/listings')
+                .catch(() => fetch('data/listings.json'))
+                .then(response => response.json())
+                .then(tours => {
+                    let filtered = tours.filter(tour => {
+                        // Filter by destination
+                        if (destination && !tour.destination.toLowerCase().includes(destination.toLowerCase())) {
+                            return false;
+                        }
+
+                        // Filter by date availability
+                        if (checkinDate || checkoutDate) {
+                            const tourDates = tour.availableDates || [];
+                            const dateMatch = tourDates.some(dateRange => {
+                                const [startDate, endDate] = dateRange.split(' to ');
+                                
+                                if (checkinDate && !checkoutDate) {
+                                    return new Date(checkinDate) >= new Date(startDate) && 
+                                           new Date(checkinDate) <= new Date(endDate);
+                                }
+                                
+                                if (checkoutDate && !checkinDate) {
+                                    return new Date(checkoutDate) >= new Date(startDate) && 
+                                           new Date(checkoutDate) <= new Date(endDate);
+                                }
+                                
+                                if (checkinDate && checkoutDate) {
+                                    return new Date(checkinDate) >= new Date(startDate) && 
+                                           new Date(checkoutDate) <= new Date(endDate);
+                                }
+                                
+                                return true;
+                            });
+                            
+                            if (!dateMatch) {
+                                return false;
+                            }
+                        }
+
+                        // Filter by price range
+                        if (priceRange) {
+                            const [minPrice, maxPrice] = priceRange.split('-').map(p => parseInt(p));
+                            if (tour.price < minPrice || tour.price > maxPrice) {
+                                return false;
+                            }
+                        }
+
+                        return true;
+                    });
+
+                    let html = `
+                        <div class="test-result">
+                            ✅ Filter executed<br>
+                            <strong>Results:</strong> ${filtered.length} tour(s) found
+                        </div>
+                    `;
+
+                    if (filtered.length === 0) {
+                        html += '<div class="test-result error">ℹ️ No tours matched the filter criteria</div>';
+                    } else {
+                        html += '<div class="tour-list">';
+                        filtered.forEach(tour => {
+                            html += `
+                                <div class="tour-card">
+                                    <h4>${tour.title}</h4>
+                                    <p><strong>Destination:</strong> ${tour.destination}</p>
+                                    <p><strong>Price:</strong> ₹${tour.price.toLocaleString()}</p>
+                                    <p><strong>Duration:</strong> ${tour.duration}</p>
+                                    <p><strong>Rating:</strong> ⭐ ${tour.rating}</p>
+                                    <p><strong>Available Dates:</strong> ${tour.availableDates.length} ranges</p>
+                                </div>
+                            `;
+                        });
+                        html += '</div>';
+                    }
+
+                    resultDiv2.innerHTML = html;
+                })
+                .catch(error => {
+                    resultDiv2.innerHTML = `<div class="test-result error">❌ Error: ${error.message}</div>`;
+                });
+        }
+
+        // Show tour summary
+        function showTourSummary() {
+            const resultDiv = document.getElementById('tour-summary');
+            resultDiv.innerHTML = '<p class="loading">Loading tour data...</p>';
+
+            fetch('/api/listings')
+                .catch(() => fetch('data/listings.json'))
+                .then(response => response.json())
+                .then(tours => {
+                    let html = '<table><tr><th>Tour</th><th>Price Range (₹)</th><th>Available Date Ranges</th></tr>';
+                    
+                    tours.forEach(tour => {
+                        const dateRanges = tour.availableDates.join('<br>');
+                        html += `
+                            <tr>
+                                <td><strong>${tour.title}</strong><br>${tour.destination}</td>
+                                <td>₹${tour.price.toLocaleString()}</td>
+                                <td>${dateRanges}</td>
+                            </tr>
+                        `;
+                    });
+                    
+                    html += '</table>';
+                    resultDiv.innerHTML = html;
+                })
+                .catch(error => {
+                    resultDiv.innerHTML = `<div class="test-result error">❌ Error: ${error.message}</div>`;
+                });
+        }
+
+        // Auto-load on page load
+        window.addEventListener('load', () => {
+            loadAndDisplayAllTours();
+            showTourSummary();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Infinity Pool",
+    "price": 5000,
+    "currency": "INR",
+    "description": "Suspendisse potenti. In faucibus massa.",
+    "image": "images/offer_1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Private villas",
+    "price": 5000,
+    "currency": "INR",
+    "description": "Suspendisse potenti. In faucibus massa.",
+    "image": "images/offer_2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Tree Houses",
+    "price": 5000,
+    "currency": "INR",
+    "description": "Suspendisse potenti. In faucibus massa.",
+    "image": "images/offer_3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Beach View",
+    "price": 5000,
+    "currency": "INR",
+    "description": "Suspendisse potenti. In faucibus massa.",
+    "image": "images/offer_4.jpg"
+  }
+]

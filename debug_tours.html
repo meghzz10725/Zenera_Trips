@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debug Tours Loading</title>
+    <style>
+        body { font-family: Arial; padding: 20px; background: #f5f5f5; }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; }
+        .log { background: #222; color: #0f0; padding: 15px; border-radius: 4px; font-family: monospace; font-size: 12px; overflow: auto; max-height: 400px; }
+        .log-entry { margin: 5px 0; }
+        .success { color: #0f0; }
+        .error { color: #f00; }
+        .info { color: #0ff; }
+        button { background: #df6e4a; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; margin: 10px 5px 10px 0; font-size: 14px; }
+        button:hover { background: #c85a3a; }
+        h2 { color: #333; border-bottom: 2px solid #df6e4a; padding-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Tour Loading Debug</h1>
+        <h2>Console Output</h2>
+        <div class="log" id="log"></div>
+        
+        <h2>Actions</h2>
+        <button onclick="testAPI()">Test API /api/listings</button>
+        <button onclick="testLocalJSON()">Test Local JSON</button>
+        <button onclick="clearLog()">Clear Log</button>
+    </div>
+
+    <script>
+        function log(message, type = 'info') {
+            const logDiv = document.getElementById('log');
+            const entry = document.createElement('div');
+            entry.className = `log-entry ${type}`;
+            const timestamp = new Date().toLocaleTimeString();
+            entry.textContent = `[${timestamp}] ${message}`;
+            logDiv.appendChild(entry);
+            logDiv.scrollTop = logDiv.scrollHeight;
+        }
+
+        function clearLog() {
+            document.getElementById('log').innerHTML = '';
+        }
+
+        function testAPI() {
+            clearLog();
+            log('🔄 Fetching from /api/listings...', 'info');
+            
+            fetch('/api/listings')
+                .then(response => {
+                    log(`📊 Response status: ${response.status}`, response.status === 200 ? 'success' : 'error');
+                    log(`📊 Content-Type: ${response.headers.get('content-type')}`, 'info');
+                    return response.json();
+                })
+                .then(data => {
+                    log(`✅ API returned ${data.length} tours`, 'success');
+                    data.forEach((tour, i) => {
+                        log(`   [${i+1}] ${tour.title} - ${tour.destination} (₹${tour.price})`, 'success');
+                    });
+                })
+                .catch(error => {
+                    log(`❌ API Error: ${error.message}`, 'error');
+                    log(`Error stack: ${error.stack}`, 'error');
+                });
+        }
+
+        function testLocalJSON() {
+            clearLog();
+            log('🔄 Fetching from data/listings.json...', 'info');
+            
+            fetch('data/listings.json')
+                .then(response => {
+                    log(`📊 Response status: ${response.status}`, response.status === 200 ? 'success' : 'error');
+                    return response.json();
+                })
+                .then(data => {
+                    log(`✅ Local JSON returned ${data.length} tours`, 'success');
+                    data.forEach((tour, i) => {
+                        log(`   [${i+1}] ${tour.title} - ${tour.destination} (₹${tour.price})`, 'success');
+                    });
+                })
+                .catch(error => {
+                    log(`❌ Local JSON Error: ${error.message}`, 'error');
+                });
+        }
+
+        // Auto-test on load
+        window.addEventListener('load', () => {
+            log('🚀 Page loaded', 'info');
+            log('Browser: ' + navigator.userAgent.substring(0, 50) + '...', 'info');
+            setTimeout(() => testAPI(), 500);
+        });
+    </script>
+</body>
+</html>

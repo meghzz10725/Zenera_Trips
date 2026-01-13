@@ -1,0 +1,2186 @@
+[
+  {
+    "id": 1763114983451,
+    "name": "Meghana R",
+    "email": "meghana.20058@gmail.com",
+    "subject": "booking issue",
+    "message": "Hello am trying to book this",
+    "receivedAt": "2025-11-14T10:09:43.451Z"
+  },
+  {
+    "id": 1763116900605,
+    "name": "Test Customer",
+    "email": "test@example.com",
+    "subject": "Test Booking Request - Kashmir",
+    "message": "Hi, I'd like to book a hotel in Kashmir for December 20-25. Please provide availability and pricing.",
+    "receivedAt": "2025-11-14T10:41:40.605Z"
+  },
+  {
+    "id": 1763125600048,
+    "name": "Test Customer",
+    "email": "test@example.com",
+    "subject": "Test Booking Request - Kashmir",
+    "message": "heyaaa",
+    "receivedAt": "2025-11-14T13:06:40.048Z"
+  },
+  {
+    "id": 1763472655773,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Bangalore\nDrop Location: Mumbai\nStart Date: 2025-11-20\nEnd Date: 2025-11-27\n\nVisiting Locations: \ngoa+Ooty+Delhi\n\nVehicle Type Required: suv\nNumber of People: 6\n\nAvailable Vehicles Found: 1\n- SUV (7 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-18T13:30:55.773Z"
+  },
+  {
+    "id": 1763473232227,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: delhi\nDrop Location: bangalore\nStart Date: 2025-11-19\nEnd Date: 2025-11-22\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: sedan\nNumber of People: 4\n\nAvailable Vehicles Found: 2\n- Economy Car (4 seats) - ₹1500/day\n- Sedan Premium (5 seats) - ₹2000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-18T13:40:32.228Z"
+  },
+  {
+    "id": 1763548283798,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-20\nEnd Date: 2025-11-24\n\nVisiting Locations: Goa+Ooty+chikamagalur\n\nVehicle Type Required: sedan\nNumber of People: 4\n\nAvailable Vehicles Found: 2\n- Economy Car (4 seats) - ₹1500/day\n- Sedan Premium (5 seats) - ₹2000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-19T10:31:23.798Z"
+  },
+  {
+    "id": 1763548360727,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-20\nEnd Date: 2025-11-24\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: sedan\nNumber of People: 4\n\nAvailable Vehicles Found: 2\n- Economy Car (4 seats) - ₹1500/day\n- Sedan Premium (5 seats) - ₹2000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-19T10:32:40.727Z"
+  },
+  {
+    "id": 1763548415810,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-20\nEnd Date: 2025-11-24\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: sedan\nNumber of People: 4\n\nAvailable Vehicles Found: 2\n- Economy Car (4 seats) - ₹1500/day\n- Sedan Premium (5 seats) - ₹2000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-19T10:33:35.810Z"
+  },
+  {
+    "id": 1763548696196,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-20\nEnd Date: 2025-11-24\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: sedan\nNumber of People: 4\n\nAvailable Vehicles Found: 2\n- Economy Car (4 seats) - ₹1500/day\n- Sedan Premium (5 seats) - ₹2000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-19T10:38:16.196Z"
+  },
+  {
+    "id": 1763550493943,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-20\nEnd Date: 2025-11-24\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: sedan\nNumber of People: 4\n\nAvailable Vehicles Found: 2\n- Economy Car (4 seats) - ₹1500/day\n- Sedan Premium (5 seats) - ₹2000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-19T11:08:13.943Z"
+  },
+  {
+    "id": 1763633334902,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-21\nEnd Date: 2025-11-25\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: sedan\nNumber of People: 4\n\nAvailable Vehicles Found: 2\n- Economy Car (4 seats) - ₹1500/day\n- Sedan Premium (5 seats) - ₹2000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-20T10:08:54.902Z"
+  },
+  {
+    "id": 1763633593866,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-21\nEnd Date: 2025-11-25\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: sedan\nNumber of People: 4\n\nAvailable Vehicles Found: 2\n- Economy Car (4 seats) - ₹1500/day\n- Sedan Premium (5 seats) - ₹2000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-20T10:13:13.866Z"
+  },
+  {
+    "id": 1763634543296,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: BangalorBangaloree\nStart Date: 2025-11-21\nEnd Date: 2025-11-25\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: suv\nNumber of People: 4\n\nAvailable Vehicles Found: 1\n- SUV (7 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-20T10:29:03.296Z"
+  },
+  {
+    "id": 1763636165560,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-21\nEnd Date: 2025-11-25\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: SUV\nNumber of People: 6\n\nAvailable Vehicles Found: 0\n\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-20T10:56:05.560Z"
+  },
+  {
+    "id": 1763636226369,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-21\nEnd Date: 2025-11-25\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: SUV\nNumber of People: 7\n\nAvailable Vehicles Found: 0\n\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-20T10:57:06.369Z"
+  },
+  {
+    "id": 1763636242934,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-21\nEnd Date: 2025-11-25\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: Economy Car\nNumber of People: 4\n\nAvailable Vehicles Found: 0\n\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-20T10:57:22.934Z"
+  },
+  {
+    "id": 1763636542377,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-21\nEnd Date: 2025-11-25\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: SUV\nNumber of People: 7\n\nAvailable Vehicles Found: 0\n\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-20T11:02:22.377Z"
+  },
+  {
+    "id": 1763636554075,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-21\nEnd Date: 2025-11-25\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: SUV\nNumber of People: 7\n\nAvailable Vehicles Found: 0\n\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-20T11:02:34.075Z"
+  },
+  {
+    "id": 1763715794273,
+    "name": "Test Customer",
+    "email": "test@example.com",
+    "subject": "Test Booking Request - Kashmir",
+    "message": "hey am trying to book a tour package",
+    "receivedAt": "2025-11-21T09:03:14.274Z"
+  },
+  {
+    "id": 1763716408067,
+    "name": "QA Tester",
+    "email": "qa.tester@example.com",
+    "subject": "Test contact",
+    "message": "This is a test message",
+    "receivedAt": "2025-11-21T09:13:28.067Z"
+  },
+  {
+    "id": 1763785091218,
+    "name": "Test Customer",
+    "email": "test@example.com",
+    "subject": "Booking Request: Kashmir Complete Experience",
+    "message": "heyy",
+    "receivedAt": "2025-11-22T04:18:11.218Z"
+  },
+  {
+    "id": 1763785305534,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: SUV\nNumber of People: 7\n\nAvailable Vehicles Found: 0\n\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T04:21:45.534Z"
+  },
+  {
+    "id": 1763787718672,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: SUV\nNumber of People: 7\n\nAvailable Vehicles Found: 0\n\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T05:01:58.672Z"
+  },
+  {
+    "id": 1763787848525,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 0\n\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T05:04:08.525Z"
+  },
+  {
+    "id": 1763787878736,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Economy Car\nNumber of People: 4\n\nAvailable Vehicles Found: 0\n\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T05:04:38.736Z"
+  },
+  {
+    "id": 1763788048745,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Sedan Premium\nNumber of People: 5\n\nAvailable Vehicles Found: 0\n\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T05:07:28.745Z"
+  },
+  {
+    "id": 1763788151025,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 0\n\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T05:09:11.025Z"
+  },
+  {
+    "id": 1763788405368,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T05:13:25.368Z"
+  },
+  {
+    "id": 1763788473845,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T05:14:33.845Z"
+  },
+  {
+    "id": 1763788493113,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T05:14:53.113Z"
+  },
+  {
+    "id": 1763788495711,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T05:14:55.711Z"
+  },
+  {
+    "id": 1763788649299,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T05:17:29.300Z"
+  },
+  {
+    "id": 1763792092498,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:14:52.499Z"
+  },
+  {
+    "id": 1763792125553,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:15:25.553Z"
+  },
+  {
+    "id": 1763792128080,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:15:28.080Z"
+  },
+  {
+    "id": 1763792167841,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:16:07.841Z"
+  },
+  {
+    "id": 1763792316213,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:18:36.213Z"
+  },
+  {
+    "id": 1763793413182,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:36:53.182Z"
+  },
+  {
+    "id": 1763793426712,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: SUV\nNumber of People: 7\n\nAvailable Vehicles Found: 1\n- SUV (7 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:37:06.712Z"
+  },
+  {
+    "id": 1763793436081,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Economy Car\nNumber of People: 4\n\nAvailable Vehicles Found: 1\n- Economy Car (4 seats) - ₹1500/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:37:16.081Z"
+  },
+  {
+    "id": 1763793448745,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Sedan Premium\nNumber of People: 5\n\nAvailable Vehicles Found: 1\n- Sedan Premium (5 seats) - ₹2000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:37:28.745Z"
+  },
+  {
+    "id": 1763793486002,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Sedan Premium\nNumber of People: 5\n\nAvailable Vehicles Found: 1\n- Sedan Premium (5 seats) - ₹2000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:38:06.002Z"
+  },
+  {
+    "id": 1763793495402,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Sedan Premium\nNumber of People: 5\n\nAvailable Vehicles Found: 1\n- Sedan Premium (5 seats) - ₹2000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:38:15.402Z"
+  },
+  {
+    "id": 1763793558749,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: SUV\nNumber of People: 7\n\nAvailable Vehicles Found: 1\n- SUV (7 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:39:18.750Z"
+  },
+  {
+    "id": 1763793947113,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: SUV\nNumber of People: 7\n\nAvailable Vehicles Found: 1\n- SUV (7 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:45:47.114Z"
+  },
+  {
+    "id": 1763794291758,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: SUV\nNumber of People: 7\n\nAvailable Vehicles Found: 1\n- SUV (7 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:51:31.758Z"
+  },
+  {
+    "id": 1763794314227,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: SUV\nNumber of People: 7\n\nAvailable Vehicles Found: 1\n- SUV (7 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:51:54.227Z"
+  },
+  {
+    "id": 1763794323841,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Economy Car\nNumber of People: 4\n\nAvailable Vehicles Found: 1\n- Economy Car (4 seats) - ₹1500/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:52:03.841Z"
+  },
+  {
+    "id": 1763794334607,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Sedan Premium\nNumber of People: 5\n\nAvailable Vehicles Found: 1\n- Sedan Premium (5 seats) - ₹2000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:52:14.607Z"
+  },
+  {
+    "id": 1763794342947,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:52:22.947Z"
+  },
+  {
+    "id": 1763794619924,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:56:59.924Z"
+  },
+  {
+    "id": 1763794622522,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:57:02.522Z"
+  },
+  {
+    "id": 1763794666832,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooy+Munnar\n\nVehicle Type Required: SUV\nNumber of People: 7\n\nAvailable Vehicles Found: 1\n- SUV (7 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:57:46.832Z"
+  },
+  {
+    "id": 1763794728503,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooy+Munnar\n\nVehicle Type Required: SUV\nNumber of People: 7\n\nAvailable Vehicles Found: 1\n- SUV (7 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T06:58:48.503Z"
+  },
+  {
+    "id": 1763794839719,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: SUV\nNumber of People: 7\n\nAvailable Vehicles Found: 1\n- SUV (7 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T07:00:39.719Z"
+  },
+  {
+    "id": 1763796299950,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T07:24:59.950Z"
+  },
+  {
+    "id": 1763796322770,
+    "name": "abc",
+    "email": "drivers@travelix.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n        ",
+    "receivedAt": "2025-11-22T07:25:22.770Z"
+  },
+  {
+    "id": 1763796368452,
+    "name": "abc",
+    "email": "drivers@travelix.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n        ",
+    "receivedAt": "2025-11-22T07:26:08.452Z"
+  },
+  {
+    "id": 1763796709662,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T07:31:49.662Z"
+  },
+  {
+    "id": 1763797525229,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: SUV\nNumber of People: 8\n\nAvailable Vehicles Found: 1\n- SUV (8 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T07:45:25.229Z"
+  },
+  {
+    "id": 1763797892697,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: SUV\nNumber of People: 8\n\nAvailable Vehicles Found: 1\n- SUV (8 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T07:51:32.697Z"
+  },
+  {
+    "id": 1763797899479,
+    "name": "abc",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:51:39.479Z"
+  },
+  {
+    "id": 1763797899491,
+    "name": "abc",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:51:39.491Z"
+  },
+  {
+    "id": 1763797899500,
+    "name": "abc",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:51:39.500Z"
+  },
+  {
+    "id": 1763797899506,
+    "name": "abc",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:51:39.506Z"
+  },
+  {
+    "id": 1763797899517,
+    "name": "abc",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:51:39.517Z"
+  },
+  {
+    "id": 1763797899525,
+    "name": "abc",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:51:39.525Z"
+  },
+  {
+    "id": 1763797899534,
+    "name": "abc",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:51:39.534Z"
+  },
+  {
+    "id": 1763797899558,
+    "name": "abc",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:51:39.558Z"
+  },
+  {
+    "id": 1763797899568,
+    "name": "abc",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:51:39.568Z"
+  },
+  {
+    "id": 1763797899576,
+    "name": "abc",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:51:39.576Z"
+  },
+  {
+    "id": 1763797929462,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T07:52:09.462Z"
+  },
+  {
+    "id": 1763797933733,
+    "name": "abc",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:13.733Z"
+  },
+  {
+    "id": 1763797933749,
+    "name": "abc",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:13.749Z"
+  },
+  {
+    "id": 1763797933763,
+    "name": "abc",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:13.763Z"
+  },
+  {
+    "id": 1763797933772,
+    "name": "abc",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:13.772Z"
+  },
+  {
+    "id": 1763797933778,
+    "name": "abc",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:13.778Z"
+  },
+  {
+    "id": 1763797933792,
+    "name": "abc",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:13.792Z"
+  },
+  {
+    "id": 1763797933800,
+    "name": "abc",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:13.800Z"
+  },
+  {
+    "id": 1763797933806,
+    "name": "abc",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:13.806Z"
+  },
+  {
+    "id": 1763797933813,
+    "name": "abc",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:13.813Z"
+  },
+  {
+    "id": 1763797933821,
+    "name": "abc",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:13.821Z"
+  },
+  {
+    "id": 1763797945875,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: Economy Car\nNumber of People: 4\n\nAvailable Vehicles Found: 1\n- Economy Car (4 seats) - ₹1500/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T07:52:25.875Z"
+  },
+  {
+    "id": 1763797949468,
+    "name": "abc",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:29.468Z"
+  },
+  {
+    "id": 1763797949481,
+    "name": "abc",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:29.481Z"
+  },
+  {
+    "id": 1763797949490,
+    "name": "abc",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:29.490Z"
+  },
+  {
+    "id": 1763797949498,
+    "name": "abc",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:29.498Z"
+  },
+  {
+    "id": 1763797949503,
+    "name": "abc",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:29.503Z"
+  },
+  {
+    "id": 1763797949512,
+    "name": "abc",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:29.512Z"
+  },
+  {
+    "id": 1763797949527,
+    "name": "abc",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:29.527Z"
+  },
+  {
+    "id": 1763797949534,
+    "name": "abc",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:29.534Z"
+  },
+  {
+    "id": 1763797949543,
+    "name": "abc",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:29.543Z"
+  },
+  {
+    "id": 1763797949552,
+    "name": "abc",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:29.552Z"
+  },
+  {
+    "id": 1763797958518,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-23\nEnd Date: 2025-11-26\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: Sedan Premium\nNumber of People: 5\n\nAvailable Vehicles Found: 1\n- Sedan Premium (5 seats) - ₹2000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-22T07:52:38.518Z"
+  },
+  {
+    "id": 1763797961499,
+    "name": "abc",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Booking Request - Sedan Premium",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Sedan Premium\nPrice: ₹2000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:41.499Z"
+  },
+  {
+    "id": 1763797961515,
+    "name": "abc",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Booking Request - Sedan Premium",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Sedan Premium\nPrice: ₹2000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:41.515Z"
+  },
+  {
+    "id": 1763797961520,
+    "name": "abc",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Booking Request - Sedan Premium",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Sedan Premium\nPrice: ₹2000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:41.520Z"
+  },
+  {
+    "id": 1763797961527,
+    "name": "abc",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Booking Request - Sedan Premium",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Sedan Premium\nPrice: ₹2000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:41.527Z"
+  },
+  {
+    "id": 1763797961534,
+    "name": "abc",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Booking Request - Sedan Premium",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Sedan Premium\nPrice: ₹2000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:41.534Z"
+  },
+  {
+    "id": 1763797961541,
+    "name": "abc",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Booking Request - Sedan Premium",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Sedan Premium\nPrice: ₹2000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:41.541Z"
+  },
+  {
+    "id": 1763797961547,
+    "name": "abc",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Booking Request - Sedan Premium",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Sedan Premium\nPrice: ₹2000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:41.547Z"
+  },
+  {
+    "id": 1763797961565,
+    "name": "abc",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Booking Request - Sedan Premium",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Sedan Premium\nPrice: ₹2000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:41.565Z"
+  },
+  {
+    "id": 1763797961575,
+    "name": "abc",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Booking Request - Sedan Premium",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Sedan Premium\nPrice: ₹2000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:41.575Z"
+  },
+  {
+    "id": 1763797961584,
+    "name": "abc",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Booking Request - Sedan Premium",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Sedan Premium\nPrice: ₹2000/day\nDates: 2025-11-23 to 2025-11-26\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-22T07:52:41.584Z"
+  },
+  {
+    "id": 1763798075621,
+    "name": "Test Customer",
+    "email": "test@example.com",
+    "subject": "Test Booking Request - Kashmir",
+    "message": "heyyy",
+    "receivedAt": "2025-11-22T07:54:35.621Z"
+  },
+  {
+    "id": 1763798104205,
+    "name": "Test Customer",
+    "email": "test@example.com",
+    "subject": "Booking Request: Kashmir Complete Experience",
+    "message": "heyyy",
+    "receivedAt": "2025-11-22T07:55:04.205Z"
+  },
+  {
+    "id": 1763798122059,
+    "name": "Test Customer",
+    "email": "test@example.com",
+    "subject": "Booking Request: Kashmir Complete Experience",
+    "message": "heyy",
+    "receivedAt": "2025-11-22T07:55:22.059Z"
+  },
+  {
+    "id": 1763893190799,
+    "name": "Test Customer",
+    "email": "test@example.com",
+    "subject": "Test Booking Request - Kashmir",
+    "message": "Hey i was just finding a tour package which can be fully customisable",
+    "receivedAt": "2025-11-23T10:19:50.799Z"
+  },
+  {
+    "id": 1763893395083,
+    "name": "Test Customer",
+    "email": "test@gmail.com",
+    "subject": "Test Booking Request - Kashmir",
+    "message": "hey i was finding a customisable tour package to kashmir",
+    "receivedAt": "2025-11-23T10:23:15.083Z"
+  },
+  {
+    "id": 1763893515363,
+    "name": "Test Customer",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "Test Booking Request - Kashmir",
+    "message": "hey i was finding a customisable tour package to kashmir",
+    "receivedAt": "2025-11-23T10:25:15.363Z"
+  },
+  {
+    "id": 1763894058586,
+    "name": "Test Customer",
+    "email": "test@gmail.com",
+    "subject": "Test Booking Request - Kashmir",
+    "message": "heyyy\n",
+    "receivedAt": "2025-11-23T10:34:18.586Z"
+  },
+  {
+    "id": 1763894178961,
+    "name": "Test Customer",
+    "email": "test@gmail.com",
+    "subject": "Test Booking Request - Kashmir",
+    "message": "heyyy",
+    "receivedAt": "2025-11-23T10:36:18.961Z"
+  },
+  {
+    "id": 1763894246645,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Go+Ooty\n\nVehicle Type Required: Hatchback\nNumber of People: 11\n\nAvailable Vehicles Found: 0\n\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T10:37:26.645Z"
+  },
+  {
+    "id": 1763894253512,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Go+Ooty\n\nVehicle Type Required: Hatchback\nNumber of People: 11\n\nAvailable Vehicles Found: 0\n\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T10:37:33.512Z"
+  },
+  {
+    "id": 1763894285468,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Go+Ooty\n\nVehicle Type Required: SUV\nNumber of People: 8\n\nAvailable Vehicles Found: 1\n- SUV (8 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T10:38:05.468Z"
+  },
+  {
+    "id": 1763894297339,
+    "name": "abc",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:38:17.339Z"
+  },
+  {
+    "id": 1763894297809,
+    "name": "abc",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:38:17.809Z"
+  },
+  {
+    "id": 1763894298003,
+    "name": "abc",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:38:18.003Z"
+  },
+  {
+    "id": 1763894298140,
+    "name": "abc",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:38:18.140Z"
+  },
+  {
+    "id": 1763894298262,
+    "name": "abc",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:38:18.262Z"
+  },
+  {
+    "id": 1763894298402,
+    "name": "abc",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:38:18.402Z"
+  },
+  {
+    "id": 1763894298564,
+    "name": "abc",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:38:18.564Z"
+  },
+  {
+    "id": 1763894298592,
+    "name": "abc",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:38:18.592Z"
+  },
+  {
+    "id": 1763894299170,
+    "name": "abc",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:38:19.170Z"
+  },
+  {
+    "id": 1763894299258,
+    "name": "abc",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:38:19.258Z"
+  },
+  {
+    "id": 1763894450444,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Go+Ooty\n\nVehicle Type Required: Economy Car\nNumber of People: 4\n\nAvailable Vehicles Found: 1\n- Economy Car (4 seats) - ₹1500/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T10:40:50.444Z"
+  },
+  {
+    "id": 1763894461478,
+    "name": "abc",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:41:01.478Z"
+  },
+  {
+    "id": 1763894461496,
+    "name": "abc",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:41:01.496Z"
+  },
+  {
+    "id": 1763894461544,
+    "name": "abc",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:41:01.544Z"
+  },
+  {
+    "id": 1763894461565,
+    "name": "abc",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:41:01.565Z"
+  },
+  {
+    "id": 1763894461587,
+    "name": "abc",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:41:01.587Z"
+  },
+  {
+    "id": 1763894461639,
+    "name": "abc",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:41:01.639Z"
+  },
+  {
+    "id": 1763894461672,
+    "name": "abc",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:41:01.672Z"
+  },
+  {
+    "id": 1763894461697,
+    "name": "abc",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:41:01.697Z"
+  },
+  {
+    "id": 1763894461766,
+    "name": "abc",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:41:01.766Z"
+  },
+  {
+    "id": 1763894461791,
+    "name": "abc",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:41:01.791Z"
+  },
+  {
+    "id": 1763894835947,
+    "name": "abc",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:47:15.947Z"
+  },
+  {
+    "id": 1763894836014,
+    "name": "abc",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:47:16.014Z"
+  },
+  {
+    "id": 1763894836330,
+    "name": "abc",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:47:16.330Z"
+  },
+  {
+    "id": 1763894836355,
+    "name": "abc",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:47:16.355Z"
+  },
+  {
+    "id": 1763894836376,
+    "name": "abc",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:47:16.376Z"
+  },
+  {
+    "id": 1763894836407,
+    "name": "abc",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:47:16.407Z"
+  },
+  {
+    "id": 1763894836450,
+    "name": "abc",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:47:16.450Z"
+  },
+  {
+    "id": 1763894836492,
+    "name": "abc",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:47:16.492Z"
+  },
+  {
+    "id": 1763894836505,
+    "name": "abc",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:47:16.505Z"
+  },
+  {
+    "id": 1763894836526,
+    "name": "abc",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Booking Request - Economy Car",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Economy Car\nPrice: ₹1500/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: \n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:47:16.526Z"
+  },
+  {
+    "id": 1763894966917,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Go+Ooty\n\nVehicle Type Required: SUV\nNumber of People: 8\n\nAvailable Vehicles Found: 1\n- SUV (8 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T10:49:26.917Z"
+  },
+  {
+    "id": 1763895001726,
+    "name": "abc",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:50:01.726Z"
+  },
+  {
+    "id": 1763895001751,
+    "name": "abc",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:50:01.751Z"
+  },
+  {
+    "id": 1763895001801,
+    "name": "abc",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:50:01.801Z"
+  },
+  {
+    "id": 1763895001813,
+    "name": "abc",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:50:01.813Z"
+  },
+  {
+    "id": 1763895001840,
+    "name": "abc",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:50:01.840Z"
+  },
+  {
+    "id": 1763895001855,
+    "name": "abc",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:50:01.855Z"
+  },
+  {
+    "id": 1763895001876,
+    "name": "abc",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:50:01.876Z"
+  },
+  {
+    "id": 1763895001909,
+    "name": "abc",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:50:01.909Z"
+  },
+  {
+    "id": 1763895001924,
+    "name": "abc",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:50:01.924Z"
+  },
+  {
+    "id": 1763895001938,
+    "name": "abc",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Booking Request - SUV",
+    "message": "\nNew Booking Request Received!\n\nVehicle: SUV\nPrice: ₹3000/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:50:01.938Z"
+  },
+  {
+    "id": 1763895069386,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Go+Ooty\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T10:51:09.386Z"
+  },
+  {
+    "id": 1763895108709,
+    "name": "abc",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:51:48.709Z"
+  },
+  {
+    "id": 1763895108747,
+    "name": "abc",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:51:48.747Z"
+  },
+  {
+    "id": 1763895108767,
+    "name": "abc",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:51:48.767Z"
+  },
+  {
+    "id": 1763895108795,
+    "name": "abc",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:51:48.795Z"
+  },
+  {
+    "id": 1763895108807,
+    "name": "abc",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:51:48.807Z"
+  },
+  {
+    "id": 1763895108819,
+    "name": "abc",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:51:48.819Z"
+  },
+  {
+    "id": 1763895108837,
+    "name": "abc",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:51:48.837Z"
+  },
+  {
+    "id": 1763895108848,
+    "name": "abc",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:51:48.849Z"
+  },
+  {
+    "id": 1763895108861,
+    "name": "abc",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:51:48.861Z"
+  },
+  {
+    "id": 1763895108882,
+    "name": "abc",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Booking Request - Hatchback",
+    "message": "\nNew Booking Request Received!\n\nVehicle: Hatchback\nPrice: ₹1200/day\nDates: 2025-11-24 to 2025-11-27\n\nCustomer Details:\nName: abc\nEmail: abc@gmail.com\nPhone: \nNotes: my ongoing visiting places(Ooty+Goa)\n\nPlease contact the customer immediately with your quote.\n            ",
+    "receivedAt": "2025-11-23T10:51:48.882Z"
+  },
+  {
+    "id": 1763895212735,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Go+Ooty\n\nVehicle Type Required: SUV\nNumber of People: 8\n\nAvailable Vehicles Found: 1\n- SUV (8 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T10:53:32.735Z"
+  },
+  {
+    "id": 1763895230269,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Go+Ooty\n\nVehicle Type Required: Economy Car\nNumber of People: 4\n\nAvailable Vehicles Found: 1\n- Economy Car (4 seats) - ₹1500/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T10:53:50.269Z"
+  },
+  {
+    "id": 1763895487381,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Go+Ooty\n\nVehicle Type Required: Sedan Premium\nNumber of People: 5\n\nAvailable Vehicles Found: 1\n- Sedan Premium (5 seats) - ₹2000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T10:58:07.381Z"
+  },
+  {
+    "id": 1763896503624,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T11:15:03.624Z"
+  },
+  {
+    "id": 1763896506339,
+    "name": "Car Rental Inquiry",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:15:06.339Z"
+  },
+  {
+    "id": 1763896506361,
+    "name": "Car Rental Inquiry",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:15:06.361Z"
+  },
+  {
+    "id": 1763896506374,
+    "name": "Car Rental Inquiry",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:15:06.374Z"
+  },
+  {
+    "id": 1763896506387,
+    "name": "Car Rental Inquiry",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:15:06.387Z"
+  },
+  {
+    "id": 1763896506395,
+    "name": "Car Rental Inquiry",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:15:06.395Z"
+  },
+  {
+    "id": 1763896506403,
+    "name": "Car Rental Inquiry",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:15:06.403Z"
+  },
+  {
+    "id": 1763896506416,
+    "name": "Car Rental Inquiry",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:15:06.416Z"
+  },
+  {
+    "id": 1763896506428,
+    "name": "Car Rental Inquiry",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:15:06.428Z"
+  },
+  {
+    "id": 1763896506443,
+    "name": "Car Rental Inquiry",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:15:06.443Z"
+  },
+  {
+    "id": 1763896506484,
+    "name": "Car Rental Inquiry",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:15:06.484Z"
+  },
+  {
+    "id": 1763896947659,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T11:22:27.659Z"
+  },
+  {
+    "id": 1763896968705,
+    "name": "Car Rental Inquiry",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:22:48.705Z"
+  },
+  {
+    "id": 1763896968736,
+    "name": "Car Rental Inquiry",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:22:48.736Z"
+  },
+  {
+    "id": 1763896968746,
+    "name": "Car Rental Inquiry",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:22:48.746Z"
+  },
+  {
+    "id": 1763896968755,
+    "name": "Car Rental Inquiry",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:22:48.755Z"
+  },
+  {
+    "id": 1763896968764,
+    "name": "Car Rental Inquiry",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:22:48.764Z"
+  },
+  {
+    "id": 1763896968771,
+    "name": "Car Rental Inquiry",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:22:48.771Z"
+  },
+  {
+    "id": 1763896968778,
+    "name": "Car Rental Inquiry",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:22:48.778Z"
+  },
+  {
+    "id": 1763896968851,
+    "name": "Car Rental Inquiry",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:22:48.851Z"
+  },
+  {
+    "id": 1763896968862,
+    "name": "Car Rental Inquiry",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:22:48.862Z"
+  },
+  {
+    "id": 1763896968871,
+    "name": "Car Rental Inquiry",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:22:48.871Z"
+  },
+  {
+    "id": 1763897704053,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T11:35:04.054Z"
+  },
+  {
+    "id": 1763897706826,
+    "name": "Car Rental Inquiry",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:35:06.826Z"
+  },
+  {
+    "id": 1763897706838,
+    "name": "Car Rental Inquiry",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:35:06.838Z"
+  },
+  {
+    "id": 1763897706853,
+    "name": "Car Rental Inquiry",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:35:06.853Z"
+  },
+  {
+    "id": 1763897706871,
+    "name": "Car Rental Inquiry",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:35:06.871Z"
+  },
+  {
+    "id": 1763897706880,
+    "name": "Car Rental Inquiry",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:35:06.880Z"
+  },
+  {
+    "id": 1763897706894,
+    "name": "Car Rental Inquiry",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:35:06.894Z"
+  },
+  {
+    "id": 1763897706906,
+    "name": "Car Rental Inquiry",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:35:06.906Z"
+  },
+  {
+    "id": 1763897706927,
+    "name": "Car Rental Inquiry",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:35:06.927Z"
+  },
+  {
+    "id": 1763897706939,
+    "name": "Car Rental Inquiry",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:35:06.939Z"
+  },
+  {
+    "id": 1763897706965,
+    "name": "Car Rental Inquiry",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T11:35:06.965Z"
+  },
+  {
+    "id": 1763902590179,
+    "name": "Test Customer",
+    "email": "test@gmail.com",
+    "subject": "Test Booking Request - Kashmir",
+    "message": "heyy just wanted to book a customisable kashmir package",
+    "receivedAt": "2025-11-23T12:56:30.179Z"
+  },
+  {
+    "id": 1763902928075,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Type Required: SUV\nNumber of People: 8\n\nAvailable Vehicles Found: 1\n- SUV (8 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T13:02:08.076Z"
+  },
+  {
+    "id": 1763902961980,
+    "name": "Car Rental Inquiry",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:02:41.980Z"
+  },
+  {
+    "id": 1763902962002,
+    "name": "Car Rental Inquiry",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:02:42.002Z"
+  },
+  {
+    "id": 1763902962022,
+    "name": "Car Rental Inquiry",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:02:42.022Z"
+  },
+  {
+    "id": 1763902962043,
+    "name": "Car Rental Inquiry",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:02:42.043Z"
+  },
+  {
+    "id": 1763902962058,
+    "name": "Car Rental Inquiry",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:02:42.058Z"
+  },
+  {
+    "id": 1763902962087,
+    "name": "Car Rental Inquiry",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:02:42.087Z"
+  },
+  {
+    "id": 1763902962116,
+    "name": "Car Rental Inquiry",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:02:42.116Z"
+  },
+  {
+    "id": 1763902962140,
+    "name": "Car Rental Inquiry",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:02:42.140Z"
+  },
+  {
+    "id": 1763902962155,
+    "name": "Car Rental Inquiry",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:02:42.155Z"
+  },
+  {
+    "id": 1763902962168,
+    "name": "Car Rental Inquiry",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:02:42.168Z"
+  },
+  {
+    "id": 1763903082133,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T13:04:42.133Z"
+  },
+  {
+    "id": 1763903083341,
+    "name": "Car Rental Inquiry",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:04:43.341Z"
+  },
+  {
+    "id": 1763903083380,
+    "name": "Car Rental Inquiry",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:04:43.380Z"
+  },
+  {
+    "id": 1763903083428,
+    "name": "Car Rental Inquiry",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:04:43.428Z"
+  },
+  {
+    "id": 1763903083505,
+    "name": "Car Rental Inquiry",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:04:43.505Z"
+  },
+  {
+    "id": 1763903083565,
+    "name": "Car Rental Inquiry",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:04:43.565Z"
+  },
+  {
+    "id": 1763903083632,
+    "name": "Car Rental Inquiry",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:04:43.632Z"
+  },
+  {
+    "id": 1763903083661,
+    "name": "Car Rental Inquiry",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:04:43.661Z"
+  },
+  {
+    "id": 1763903083676,
+    "name": "Car Rental Inquiry",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:04:43.676Z"
+  },
+  {
+    "id": 1763903083693,
+    "name": "Car Rental Inquiry",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:04:43.693Z"
+  },
+  {
+    "id": 1763903083751,
+    "name": "Car Rental Inquiry",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:04:43.751Z"
+  },
+  {
+    "id": 1763903160487,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Type Required: Economy Car\nNumber of People: 4\n\nAvailable Vehicles Found: 1\n- Economy Car (4 seats) - ₹1500/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T13:06:00.487Z"
+  },
+  {
+    "id": 1763903162104,
+    "name": "Car Rental Inquiry",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Car Rental Inquiry - Economy Car",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Economy Car\nSeats Required: 4 passengers\nPrice: ₹1500/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:02.104Z"
+  },
+  {
+    "id": 1763903162183,
+    "name": "Car Rental Inquiry",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Car Rental Inquiry - Economy Car",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Economy Car\nSeats Required: 4 passengers\nPrice: ₹1500/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:02.183Z"
+  },
+  {
+    "id": 1763903162257,
+    "name": "Car Rental Inquiry",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Car Rental Inquiry - Economy Car",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Economy Car\nSeats Required: 4 passengers\nPrice: ₹1500/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:02.257Z"
+  },
+  {
+    "id": 1763903162285,
+    "name": "Car Rental Inquiry",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Car Rental Inquiry - Economy Car",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Economy Car\nSeats Required: 4 passengers\nPrice: ₹1500/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:02.285Z"
+  },
+  {
+    "id": 1763903162342,
+    "name": "Car Rental Inquiry",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Car Rental Inquiry - Economy Car",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Economy Car\nSeats Required: 4 passengers\nPrice: ₹1500/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:02.342Z"
+  },
+  {
+    "id": 1763903162363,
+    "name": "Car Rental Inquiry",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Car Rental Inquiry - Economy Car",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Economy Car\nSeats Required: 4 passengers\nPrice: ₹1500/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:02.363Z"
+  },
+  {
+    "id": 1763903162403,
+    "name": "Car Rental Inquiry",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Car Rental Inquiry - Economy Car",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Economy Car\nSeats Required: 4 passengers\nPrice: ₹1500/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:02.403Z"
+  },
+  {
+    "id": 1763903162431,
+    "name": "Car Rental Inquiry",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Car Rental Inquiry - Economy Car",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Economy Car\nSeats Required: 4 passengers\nPrice: ₹1500/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:02.431Z"
+  },
+  {
+    "id": 1763903162447,
+    "name": "Car Rental Inquiry",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - Economy Car",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Economy Car\nSeats Required: 4 passengers\nPrice: ₹1500/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:02.447Z"
+  },
+  {
+    "id": 1763903162465,
+    "name": "Car Rental Inquiry",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - Economy Car",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Economy Car\nSeats Required: 4 passengers\nPrice: ₹1500/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:02.465Z"
+  },
+  {
+    "id": 1763903171339,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Type Required: Sedan Premium\nNumber of People: 5\n\nAvailable Vehicles Found: 1\n- Sedan Premium (5 seats) - ₹2000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T13:06:11.339Z"
+  },
+  {
+    "id": 1763903172777,
+    "name": "Car Rental Inquiry",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Car Rental Inquiry - Sedan Premium",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Sedan Premium\nSeats Required: 5 passengers\nPrice: ₹2000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:12.777Z"
+  },
+  {
+    "id": 1763903172795,
+    "name": "Car Rental Inquiry",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Car Rental Inquiry - Sedan Premium",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Sedan Premium\nSeats Required: 5 passengers\nPrice: ₹2000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:12.795Z"
+  },
+  {
+    "id": 1763903172815,
+    "name": "Car Rental Inquiry",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Car Rental Inquiry - Sedan Premium",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Sedan Premium\nSeats Required: 5 passengers\nPrice: ₹2000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:12.815Z"
+  },
+  {
+    "id": 1763903172847,
+    "name": "Car Rental Inquiry",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Car Rental Inquiry - Sedan Premium",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Sedan Premium\nSeats Required: 5 passengers\nPrice: ₹2000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:12.847Z"
+  },
+  {
+    "id": 1763903172864,
+    "name": "Car Rental Inquiry",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Car Rental Inquiry - Sedan Premium",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Sedan Premium\nSeats Required: 5 passengers\nPrice: ₹2000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:12.864Z"
+  },
+  {
+    "id": 1763903172879,
+    "name": "Car Rental Inquiry",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Car Rental Inquiry - Sedan Premium",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Sedan Premium\nSeats Required: 5 passengers\nPrice: ₹2000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:12.879Z"
+  },
+  {
+    "id": 1763903172895,
+    "name": "Car Rental Inquiry",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - Sedan Premium",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Sedan Premium\nSeats Required: 5 passengers\nPrice: ₹2000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:12.895Z"
+  },
+  {
+    "id": 1763903172908,
+    "name": "Car Rental Inquiry",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - Sedan Premium",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Sedan Premium\nSeats Required: 5 passengers\nPrice: ₹2000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:12.908Z"
+  },
+  {
+    "id": 1763903172920,
+    "name": "Car Rental Inquiry",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Car Rental Inquiry - Sedan Premium",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Sedan Premium\nSeats Required: 5 passengers\nPrice: ₹2000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:12.920Z"
+  },
+  {
+    "id": 1763903172950,
+    "name": "Car Rental Inquiry",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Car Rental Inquiry - Sedan Premium",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Gokarna+Ooty+Munnar\n\nVehicle Requested:\nType: Sedan Premium\nSeats Required: 5 passengers\nPrice: ₹2000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:06:12.950Z"
+  },
+  {
+    "id": 1763903289762,
+    "name": "Meghana R",
+    "email": "tes@gmail.com",
+    "subject": "Booking Process",
+    "message": "wanted to know more about the booking process",
+    "receivedAt": "2025-11-23T13:08:09.762Z"
+  },
+  {
+    "id": 1763905671025,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Goa+Ooty+gokarna+Munnar\n\nVehicle Type Required: Hatchback\nNumber of People: 10\n\nAvailable Vehicles Found: 1\n- Hatchback (10 seats) - ₹1200/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T13:47:51.026Z"
+  },
+  {
+    "id": 1763905672475,
+    "name": "Car Rental Inquiry",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty+gokarna+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:47:52.475Z"
+  },
+  {
+    "id": 1763905672510,
+    "name": "Car Rental Inquiry",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty+gokarna+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:47:52.510Z"
+  },
+  {
+    "id": 1763905672535,
+    "name": "Car Rental Inquiry",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty+gokarna+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:47:52.535Z"
+  },
+  {
+    "id": 1763905672574,
+    "name": "Car Rental Inquiry",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty+gokarna+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:47:52.574Z"
+  },
+  {
+    "id": 1763905672634,
+    "name": "Car Rental Inquiry",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty+gokarna+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:47:52.634Z"
+  },
+  {
+    "id": 1763905672657,
+    "name": "Car Rental Inquiry",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty+gokarna+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:47:52.657Z"
+  },
+  {
+    "id": 1763905672691,
+    "name": "Car Rental Inquiry",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty+gokarna+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:47:52.691Z"
+  },
+  {
+    "id": 1763905672712,
+    "name": "Car Rental Inquiry",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty+gokarna+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:47:52.712Z"
+  },
+  {
+    "id": 1763905672739,
+    "name": "Car Rental Inquiry",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty+gokarna+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:47:52.739Z"
+  },
+  {
+    "id": 1763905672768,
+    "name": "Car Rental Inquiry",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Car Rental Inquiry - Hatchback",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty+gokarna+Munnar\n\nVehicle Requested:\nType: Hatchback\nSeats Required: 10 passengers\nPrice: ₹1200/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:47:52.768Z"
+  },
+  {
+    "id": 1763906388960,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Goa+Ooty\n\nVehicle Type Required: SUV\nNumber of People: 8\n\nAvailable Vehicles Found: 1\n- SUV (8 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T13:59:48.960Z"
+  },
+  {
+    "id": 1763906391208,
+    "name": "Car Rental Inquiry",
+    "email": "meghanar23aids@rnsit.ac.in",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:59:51.208Z"
+  },
+  {
+    "id": 1763906391260,
+    "name": "Car Rental Inquiry",
+    "email": "chetanhoskhande3@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:59:51.260Z"
+  },
+  {
+    "id": 1763906391298,
+    "name": "Car Rental Inquiry",
+    "email": "1rn23ad032.meghana@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:59:51.298Z"
+  },
+  {
+    "id": 1763906391324,
+    "name": "Car Rental Inquiry",
+    "email": "5360304.chetan@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:59:51.324Z"
+  },
+  {
+    "id": 1763906391345,
+    "name": "Car Rental Inquiry",
+    "email": "mahadevcostumes@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:59:51.345Z"
+  },
+  {
+    "id": 1763906391390,
+    "name": "Car Rental Inquiry",
+    "email": "creativestuff990@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:59:51.390Z"
+  },
+  {
+    "id": 1763906391403,
+    "name": "Car Rental Inquiry",
+    "email": "shwethahoskhande@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:59:51.403Z"
+  },
+  {
+    "id": 1763906391416,
+    "name": "Car Rental Inquiry",
+    "email": "advocate.ravindravg70@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:59:51.416Z"
+  },
+  {
+    "id": 1763906391438,
+    "name": "Car Rental Inquiry",
+    "email": "geetha.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:59:51.439Z"
+  },
+  {
+    "id": 1763906391452,
+    "name": "Car Rental Inquiry",
+    "email": "mahadev.cgg@gmail.com",
+    "subject": "New Car Rental Inquiry - SUV",
+    "message": "\nNew Car Rental Inquiry!\n\nTrip Details:\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\nVisiting Locations: Goa+Ooty\n\nVehicle Requested:\nType: SUV\nSeats Required: 8 passengers\nPrice: ₹3000/day\n\nPlease respond with your availability and quote for this trip.\n            ",
+    "receivedAt": "2025-11-23T13:59:51.452Z"
+  },
+  {
+    "id": 1763908723387,
+    "name": "Car Rental Search",
+    "email": "admin@travelix.com",
+    "subject": "New Car Rental Search - Inquiry",
+    "message": "\nCar Rental Search Request:\n\nPickup Location: Delhi\nDrop Location: Bangalore\nStart Date: 2025-11-24\nEnd Date: 2025-11-27\n\nVisiting Locations: Goa+Ooty+Munnar\n\nVehicle Type Required: SUV\nNumber of People: 8\n\nAvailable Vehicles Found: 1\n- SUV (8 seats) - ₹3000/day\n\nThis information should be forwarded to relevant drivers for quotation.\n        ",
+    "receivedAt": "2025-11-23T14:38:43.387Z"
+  }
+]

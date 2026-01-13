@@ -1,0 +1,102 @@
+[
+    {
+        "id": "agent_001",
+        "name": "Bangalore City Tours",
+        "location": "Majestic, Bangalore",
+        "phone": "+91-9845012345",
+        "email": "info@blr-citytours.com",
+        "rating": 4.5,
+        "logo": "images/agent_1.jpg",
+        "description": "Specializing in local Bangalore heritage and sightseeing tours since 2010."
+    },
+    {
+        "id": "agent_002",
+        "name": "Garden City Explorers",
+        "location": "Jayanagar, Bangalore",
+        "phone": "+91-9845023456",
+        "email": "contact@gardencityexplorers.in",
+        "rating": 4.8,
+        "logo": "images/agent_2.jpg",
+        "description": "Eco-friendly tours focused on the lush gardens and parks of Bangalore."
+    },
+    {
+        "id": "agent_003",
+        "name": "Mysore Royal Gateways",
+        "location": "Malleshwaram, Bangalore",
+        "phone": "+91-9845034567",
+        "email": "bookings@mysorenroyal.com",
+        "rating": 4.2,
+        "logo": "images/agent_3.jpg",
+        "description": "Expert guides for day trips focused on royal heritage."
+    },
+    {
+        "id": "agent_004",
+        "name": "Silicon Valley Safaris",
+        "location": "Whitefield, Bangalore",
+        "phone": "+91-9845045678",
+        "email": "tours@siliconvalley-safaris.com",
+        "rating": 4.6,
+        "logo": "images/agent_4.jpg",
+        "description": "Unique tech-centered tours and corporate getaways in and around the IT hubs."
+    },
+    {
+        "id": "agent_005",
+        "name": "Deccan Heritage Tours",
+        "location": "Indiranagar, Bangalore",
+        "phone": "+91-9845056789",
+        "email": "hello@deccanheritage.com",
+        "rating": 4.9,
+        "logo": "images/agent_5.jpg",
+        "description": "Preserving history through curated walks and heritage site visits."
+    },
+    {
+        "id": "agent_006",
+        "name": "Urban Explorers Hub",
+        "location": "Koramangala, Bangalore",
+        "phone": "+91-9845067890",
+        "email": "contact@urbanexplorers.in",
+        "rating": 4.4,
+        "logo": "images/agent_6.jpg",
+        "description": "City-wide tours with a focus on local food and bustling markets."
+    },
+    {
+        "id": "agent_007",
+        "name": "Western Ghats Expeditions",
+        "location": "Banashankari, Bangalore",
+        "phone": "+91-9845078901",
+        "email": "explore@westernghats.com",
+        "rating": 4.7,
+        "logo": "images/agent_7.jpg",
+        "description": "Specialists in trekking and nature retreats across Karnataka."
+    },
+    {
+        "id": "agent_008",
+        "name": "Sandalwood Luxury Tours",
+        "location": "Varthur, Bangalore",
+        "phone": "+91-9845089012",
+        "email": "luxury@sandalwoodtours.com",
+        "rating": 4.3,
+        "logo": "images/agent_8.jpg",
+        "description": "Luxury day trips and staycations inspired by royal heritage."
+    },
+    {
+        "id": "agent_009",
+        "name": "Coastal Karnataka Tours",
+        "location": "RT Nagar, Bangalore",
+        "phone": "+91-9845090123",
+        "email": "coastal@karnatakatours.com",
+        "rating": 4.5,
+        "logo": "images/agent_9.jpg",
+        "description": "Explore the beautiful beaches and seafood of the Karnataka coast."
+    },
+    {
+        "id": "agent_010",
+        "name": "Wanderlust Karnataka",
+        "location": "Hebbal, Bangalore",
+        "phone": "+91-9845001234",
+        "email": "hello@wanderlustkarnataka.com",
+        "rating": 4.6,
+        "logo": "images/agent_10.jpg",
+        "description": "Curated adventure and cultural trips for the modern traveler."
+    }
+]

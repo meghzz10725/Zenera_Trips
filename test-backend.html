@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travelix Backend Test</title>
+    <style>
+        body { font-family: Arial; margin: 20px; background: #f5f5f5; }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; }
+        h1 { color: #333; }
+        .test { margin: 15px 0; padding: 10px; background: #f9f9f9; border-left: 4px solid #007bff; }
+        .test.pass { border-left-color: #28a745; }
+        .test.fail { border-left-color: #dc3545; }
+        .test-name { font-weight: bold; margin-bottom: 5px; }
+        .test-result { font-size: 12px; color: #666; margin-top: 5px; }
+        pre { background: #f4f4f4; padding: 10px; overflow-x: auto; font-size: 12px; }
+        button { padding: 10px 20px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; margin-bottom: 10px; }
+        button:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✓ Travelix Backend API Tests</h1>
+        <p>This page tests all backend endpoints. Results will appear below.</p>
+        <button onclick="runAllTests()">Run All Tests</button>
+        <div id="results"></div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:3000/api';
+
+        async function testEndpoint(name, endpoint, method = 'GET', body = null) {
+            try {
+                const options = {
+                    method: method,
+                    headers: { 'Content-Type': 'application/json' }
+                };
+                if (body) options.body = JSON.stringify(body);
+
+                const res = await fetch(endpoint, options);
+                const data = await res.json();
+                
+                return {
+                    pass: true,
+                    name,
+                    endpoint,
+                    status: res.status,
+                    data: data
+                };
+            } catch (err) {
+                return {
+                    pass: false,
+                    name,
+                    endpoint,
+                    error: err.message
+                };
+            }
+        }
+
+        async function runAllTests() {
+            const results = document.getElementById('results');
+            results.innerHTML = '<p>Running tests...</p>';
+
+            const tests = [
+                testEndpoint('GET /api/offers', `${API_BASE}/offers`),
+                testEndpoint('GET /api/blog', `${API_BASE}/blog`),
+                testEndpoint('GET /api/blog/1', `${API_BASE}/blog/1`),
+                testEndpoint('GET /api/listings', `${API_BASE}/listings`),
+                testEndpoint('GET /api/listings/1', `${API_BASE}/listings/1`),
+                testEndpoint('GET /api/testimonials', `${API_BASE}/testimonials`),
+                testEndpoint('GET /api/about', `${API_BASE}/about`),
+                testEndpoint('POST /api/contact', `${API_BASE}/contact`, 'POST', {
+                    name: 'Test User',
+                    email: 'test@example.com',
+                    subject: 'Backend Test',
+                    message: 'This is a test message from the API test page.'
+                })
+            ];
+
+            const allResults = await Promise.all(tests);
+            let html = '';
+
+            allResults.forEach(result => {
+                const statusClass = result.pass ? 'pass' : 'fail';
+                const statusIcon = result.pass ? '✓' : '✗';
+                const dataStr = JSON.stringify(result.data || result.error, null, 2).substring(0, 200);
+                
+                html += `
+                    <div class="test ${statusClass}">
+                        <div class="test-name">${statusIcon} ${result.name}</div>
+                        <div class="test-result"><strong>Endpoint:</strong> ${result.endpoint}</div>
+                        <div class="test-result"><strong>Status:</strong> ${result.status || 'ERROR'}</div>
+                        <div class="test-result"><strong>Response:</strong><pre>${dataStr}${result.data && result.data.length > 100 ? '...' : ''}</pre></div>
+                    </div>
+                `;
+            });
+
+            const passed = allResults.filter(r => r.pass).length;
+            const total = allResults.length;
+
+            html = `<h2>${passed}/${total} Tests Passed</h2>` + html;
+            results.innerHTML = html;
+        }
+
+        // Run tests on page load
+        window.addEventListener('load', runAllTests);
+    </script>
+</body>
+</html>

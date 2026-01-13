@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Carla Smith",
+    "date": "May 24, 2017",
+    "quote": "Best holiday ever",
+    "text": "Nullam eu convallis tortor. Suspendisse potenti. In faucibus massa arcu, vitae cursus mi hendrerit nec.",
+    "image": "images/test_1.jpg",
+    "icon": "images/backpack.png"
+  },
+  {
+    "id": 2,
+    "name": "John Doe",
+    "date": "May 25, 2017",
+    "quote": "Amazing experience",
+    "text": "Aenean in lacus ligula. Phasellus euismod gravida eros. Aenean nec ipsum aliquet.",
+    "image": "images/test_2.jpg",
+    "icon": "images/island_t.png"
+  },
+  {
+    "id": 3,
+    "name": "Sarah Wilson",
+    "date": "May 26, 2017",
+    "quote": "Highly recommended",
+    "text": "Vivamus quis vulputate eros, iaculis consequat nisl. Nunc et suscipit urna.",
+    "image": "images/test_3.jpg",
+    "icon": "images/kayak.png"
+  },
+  {
+    "id": 4,
+    "name": "Michael Brown",
+    "date": "May 27, 2017",
+    "quote": "Great service",
+    "text": "Integer elementum orci eu vehicula pretium. Donec bibendum tristique condimentum.",
+    "image": "images/test_2.jpg",
+    "icon": "images/island_t.png"
+  },
+  {
+    "id": 5,
+    "name": "Emma Taylor",
+    "date": "May 28, 2017",
+    "quote": "Perfect vacation",
+    "text": "Etiam id lorem eu nisl pellentesque semper. Nullam tincidunt metus placerat.",
+    "image": "images/test_1.jpg",
+    "icon": "images/backpack.png"
+  }
+]
